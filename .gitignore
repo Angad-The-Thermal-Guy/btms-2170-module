@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+build_frames/
+cfd/results/*.h5
+cfd/results/*.cas*
+cfd/results/*.dat*
+.venv/
+.pytest_cache/

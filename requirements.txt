@@ -1,0 +1,14 @@
+# analysis (required)
+numpy>=1.26
+matplotlib>=3.8
+pyyaml>=6.0
+CoolProp>=6.6
+pytest>=8.0
+# notebook
+nbformat>=5.9
+nbconvert>=7.0
+ipykernel>=6.0
+# CAD rebuild, renders and exports (optional)
+cadquery>=2.4
+pyvista>=0.43
+trimesh>=4.0
