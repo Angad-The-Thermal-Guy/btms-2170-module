@@ -1,0 +1,750 @@
+{
+ "about": {
+  "design": "BTMS_module_S4P46 (V1, replayed from cad/BTMS_module_S4P46.sc document.json)",
+  "note": "Used to measure every V1 body in SolidCraft; see cad/solidcraft/v1_measured.json"
+ },
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cell_D",
+    "expression": "21",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cell_H",
+    "expression": "70",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cell_gap",
+    "expression": "1",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cell_pitch",
+    "expression": "cell_D + cell_gap",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "row_offset",
+    "expression": "cell_pitch / 2",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "row_spacing",
+    "expression": "cell_pitch * sin(60 deg)",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cells_per_row",
+    "expression": "23",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rows_per_grp",
+    "expression": "2",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "N_series",
+    "expression": "4",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ribbon_t",
+    "expression": "2",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ribbon_wall",
+    "expression": "0.4",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ribbon_h",
+    "expression": "56",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pad_t",
+    "expression": "0.5",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "holder_t",
+    "expression": "2",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "busbar_t",
+    "expression": "1",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "base_t",
+    "expression": "3",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "endplate_t",
+    "expression": "4",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hdr_w",
+    "expression": "14",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hdr_wall",
+    "expression": "1.5",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hdr_h",
+    "expression": "62",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hdr_clear",
+    "expression": "1",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Cylinder1",
+    "operation": "new_body",
+    "body_name": "CELL_A",
+    "radius": "(cell_D) / 2",
+    "height": "cell_H",
+    "base": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Cylinder2",
+    "operation": "new_body",
+    "body_name": "CELL_B",
+    "radius": "(cell_D) / 2",
+    "height": "cell_H",
+    "base": [
+     "row_spacing",
+     "row_offset",
+     0.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "CELL_ARRAY",
+    "bodies": [
+     "CELL_A",
+     "CELL_B"
+    ],
+    "dir1": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "count1": "cells_per_row",
+    "spacing1": "cell_pitch",
+    "dir2": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "count2": "N_series",
+    "spacing2": "43.05256"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box1",
+    "operation": "new_body",
+    "body_name": "BASE_PLATE",
+    "length": "177.2102",
+    "width": "556",
+    "height": "3",
+    "center": [
+     74.1051,
+     247.5,
+     -4.5
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box2",
+    "operation": "new_body",
+    "body_name": "HOLDER_BOTTOM",
+    "length": "169.2102",
+    "width": "516",
+    "height": "2",
+    "center": [
+     74.1051,
+     247.5,
+     -1.0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box3",
+    "operation": "new_body",
+    "body_name": "HOLDER_TOP",
+    "length": "169.2102",
+    "width": "516",
+    "height": "2",
+    "center": [
+     74.1051,
+     247.5,
+     71.0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box4",
+    "operation": "new_body",
+    "body_name": "BUSBAR_BOTTOM_0",
+    "length": "40.05256",
+    "width": "516",
+    "height": "1",
+    "center": [
+     9.52628,
+     247.5,
+     -2.5
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box5",
+    "operation": "new_body",
+    "body_name": "BUSBAR_TOP_0",
+    "length": "40.05256",
+    "width": "516",
+    "height": "1",
+    "center": [
+     9.52628,
+     247.5,
+     72.5
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "BUSBAR_BOTTOM_ARRAY",
+    "bodies": [
+     "BUSBAR_BOTTOM_0"
+    ],
+    "dir1": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "count1": "4",
+    "spacing1": "43.05256"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "BUSBAR_TOP_ARRAY",
+    "bodies": [
+     "BUSBAR_TOP_0"
+    ],
+    "dir1": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "count1": "4",
+    "spacing1": "43.05256"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Cylinder3",
+    "operation": "cut",
+    "participants": [
+     "HOLDER_BOTTOM"
+    ],
+    "radius": "(cell_D - 1.0) / 2",
+    "height": "3",
+    "base": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "HOLE_BOTTOM_A",
+    "operation": "cut",
+    "participants": [
+     "HOLDER_BOTTOM"
+    ],
+    "radius": "(cell_D - 1.0) / 2",
+    "height": "3",
+    "base": [
+     "row_spacing",
+     "row_offset",
+     0.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "HOLDER_BOTTOM_HOLES",
+    "features": [
+     "Cylinder3",
+     "HOLE_BOTTOM_A"
+    ],
+    "dir1": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "count1": "23",
+    "spacing1": "cell_pitch",
+    "dir2": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "count2": "4",
+    "spacing2": "43.05256"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "HOLE_BOT_A",
+    "operation": "cut",
+    "participants": [
+     "HOLDER_BOTTOM"
+    ],
+    "radius": "(cell_D - 1.0) / 2",
+    "height": "4",
+    "base": [
+     0.0,
+     0.0,
+     -3.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "HOLE_BOT_B",
+    "operation": "cut",
+    "participants": [
+     "HOLDER_BOTTOM"
+    ],
+    "radius": "(cell_D - 1.0) / 2",
+    "height": "4",
+    "base": [
+     "row_spacing",
+     "row_offset",
+     -3.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "HOLDER_BOTTOM_HOLES_V2",
+    "features": [
+     "HOLE_BOT_A",
+     "HOLE_BOT_B"
+    ],
+    "dir1": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "count1": "23",
+    "spacing1": "cell_pitch",
+    "dir2": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "count2": "4",
+    "spacing2": "43.05256"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "HOLE_TOP_A",
+    "operation": "cut",
+    "participants": [
+     "HOLDER_TOP"
+    ],
+    "radius": "(cell_D - 1.0) / 2",
+    "height": "4",
+    "base": [
+     0.0,
+     0.0,
+     69.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "HOLE_TOP_B",
+    "operation": "cut",
+    "participants": [
+     "HOLDER_TOP"
+    ],
+    "radius": "(cell_D - 1.0) / 2",
+    "height": "4",
+    "base": [
+     "row_spacing",
+     "row_offset",
+     69.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "HOLDER_TOP_HOLES_V2",
+    "features": [
+     "HOLE_TOP_A",
+     "HOLE_TOP_B"
+    ],
+    "dir1": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "count1": "23",
+    "spacing1": "cell_pitch",
+    "dir2": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "count2": "4",
+    "spacing2": "43.05256"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box6",
+    "operation": "new_body",
+    "body_name": "COOLANT_RIBBON_0",
+    "length": "ribbon_t",
+    "width": "518",
+    "height": "ribbon_h",
+    "center": [
+     31.05256,
+     247.5,
+     35.0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box7",
+    "operation": "new_body",
+    "body_name": "PAD_A_0",
+    "length": "pad_t",
+    "width": "516",
+    "height": "ribbon_h",
+    "center": [
+     29.80256,
+     247.5,
+     35.0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box8",
+    "operation": "new_body",
+    "body_name": "PAD_B_0",
+    "length": "pad_t",
+    "width": "516",
+    "height": "ribbon_h",
+    "center": [
+     32.30256,
+     247.5,
+     35.0
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "RIBBON_PAD_ARRAY",
+    "bodies": [
+     "COOLANT_RIBBON_0",
+     "PAD_A_0",
+     "PAD_B_0"
+    ],
+    "dir1": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "count1": "3",
+    "spacing1": "43.05256"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box9",
+    "operation": "new_body",
+    "body_name": "HEADER_IN_OUTER",
+    "length": "169.2102",
+    "width": "14",
+    "height": "62",
+    "center": [
+     74.1051,
+     -18.5,
+     35.0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box10",
+    "operation": "cut",
+    "participants": [
+     "HEADER_IN_OUTER"
+    ],
+    "length": "169.2102",
+    "width": "11",
+    "height": "59",
+    "center": [
+     74.1051,
+     -18.5,
+     35.0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box11",
+    "operation": "new_body",
+    "body_name": "HEADER_OUT_OUTER",
+    "length": "169.2102",
+    "width": "14",
+    "height": "62",
+    "center": [
+     74.1051,
+     513.5,
+     35.0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box12",
+    "operation": "cut",
+    "participants": [
+     "HEADER_OUT_OUTER"
+    ],
+    "length": "169.2102",
+    "width": "11",
+    "height": "59",
+    "center": [
+     74.1051,
+     513.5,
+     35.0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box13",
+    "operation": "cut",
+    "participants": [
+     "COOLANT_RIBBON_0",
+     "HEADER_IN_OUTER",
+     "HEADER_OUT_OUTER"
+    ],
+    "length": "1.2",
+    "width": "523",
+    "height": "55.2",
+    "center": [
+     31.05256,
+     247.5,
+     35.0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box14",
+    "operation": "cut",
+    "participants": [
+     "COOLANT_RIBBON_0 (2)",
+     "HEADER_IN_OUTER",
+     "HEADER_OUT_OUTER"
+    ],
+    "length": "1.2",
+    "width": "523",
+    "height": "55.2",
+    "center": [
+     74.10512,
+     247.5,
+     35.0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box15",
+    "operation": "cut",
+    "participants": [
+     "COOLANT_RIBBON_0 (3)",
+     "HEADER_IN_OUTER",
+     "HEADER_OUT_OUTER"
+    ],
+    "length": "1.2",
+    "width": "523",
+    "height": "55.2",
+    "center": [
+     117.15768,
+     247.5,
+     35.0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box16",
+    "operation": "new_body",
+    "body_name": "END_PLATE_A",
+    "length": "4",
+    "width": "556",
+    "height": "79",
+    "center": [
+     -12.5,
+     247.5,
+     33.5
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Box17",
+    "operation": "new_body",
+    "body_name": "END_PLATE_B",
+    "length": "4",
+    "width": "556",
+    "height": "79",
+    "center": [
+     160.7102,
+     247.5,
+     33.5
+    ]
+   }
+  }
+ ]
+}

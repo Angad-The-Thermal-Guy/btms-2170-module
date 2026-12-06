@@ -1,256 +1,907 @@
 {
+ "v1": {
+  "version": "v1",
   "module": {
-    "n_parallel": 46,
-    "n_series": 4,
-    "n_cells": 184,
-    "V_nom": 14.4,
-    "Ah": 230.0,
-    "kWh": 3.312
+   "n_parallel": 46,
+   "n_series": 4,
+   "n_cells": 184,
+   "V_nom": 14.4,
+   "Ah": 230.0,
+   "kWh": 3.312
   },
   "heat": [
-    {
-      "C_rate": 1.0,
-      "I_cell_A": 5.0,
-      "Q_cell_W": 0.5,
-      "Q_module_W": 92.0
-    },
-    {
-      "C_rate": 2.0,
-      "I_cell_A": 10.0,
-      "Q_cell_W": 2.0,
-      "Q_module_W": 368.0
-    },
-    {
-      "C_rate": 3.0,
-      "I_cell_A": 15.0,
-      "Q_cell_W": 4.5,
-      "Q_module_W": 828.0
-    }
+   {
+    "C_rate": 1.0,
+    "I_cell_A": 5.0,
+    "Q_cell_W": 0.5,
+    "Q_module_W": 92.0
+   },
+   {
+    "C_rate": 2.0,
+    "I_cell_A": 10.0,
+    "Q_cell_W": 2.0,
+    "Q_module_W": 368.0
+   },
+   {
+    "C_rate": 3.0,
+    "I_cell_A": 15.0,
+    "Q_cell_W": 4.5,
+    "Q_module_W": 828.0
+   }
   ],
   "channel": {
-    "Q_total_Lpm": 4.0,
-    "Q_ch_m3s": 2.2222222222222223e-05,
-    "m_dot_ch": 0.02360470854418054,
-    "A": 6.624e-05,
-    "Dh": 0.002348936170212766,
-    "alpha": 0.021739130434782605,
-    "v": 0.33548040794417605,
-    "Re": 265.2090532826941,
-    "Pr": 26.85941516496454,
-    "L_hydro": 0.031147956896180242,
-    "L_therm": 0.8366159058149254,
-    "x_star": 0.02965470406469868,
-    "Gz": 33.72146280125628,
-    "fRe": 23.3145523641181,
-    "Nu_fd": 7.8812194225613945,
-    "Nu_dev": 8.380232005425976,
-    "h_fd": 1316.0820171769194,
-    "h_dev": 1369.637227859149,
-    "dp_friction": 4635.245674217748,
-    "dp_developing": 40.28796971404449,
-    "dp_minor": 89.66165366627112,
-    "dp_channel": 4765.195297598064
+   "Q_total_Lpm": 4.0,
+   "Q_ch_m3s": 2.2222222222222223e-05,
+   "m_dot_ch": 0.02360470854418054,
+   "A": 6.624e-05,
+   "Dh": 0.002348936170212766,
+   "alpha": 0.021739130434782605,
+   "v": 0.33548040794417605,
+   "Re": 265.2090532826941,
+   "Pr": 26.85941516496454,
+   "L_hydro": 0.031147956896180242,
+   "L_therm": 0.8366159058149254,
+   "x_star": 0.02965470406469868,
+   "Gz": 33.72146280125628,
+   "fRe": 23.3145523641181,
+   "Nu_fd": 7.8812194225613945,
+   "Nu_dev": 8.380232005425976,
+   "h_fd": 1316.0820171769194,
+   "h_dev": 1369.637227859149,
+   "dp_friction": 4635.245674217748,
+   "dp_developing": 40.28796971404449,
+   "dp_minor": 89.66165366627112,
+   "dp_channel": 4765.195297598064
   },
   "manifold": {
-    "U": {
-      "layout": "U",
-      "share": [
-        0.33345865071972974,
-        0.333308266464052,
-        0.33323308281763486
-      ],
-      "maldistribution_pct": 0.06767037062837812,
-      "dp_total_Pa": 4640.016389958556,
-      "v_header": 0.1027221366204417,
-      "Re_header": 641.0481687918834,
-      "dyn_header_over_dp_channel": 0.0011760574686194131
-    },
-    "Z": {
-      "layout": "Z",
-      "share": [
-        0.3333458667686821,
-        0.3333082664640519,
-        0.33334586676868233
-      ],
-      "maldistribution_pct": 0.011280091389105976,
-      "dp_total_Pa": 4640.016742430338,
-      "v_header": 0.1027221366204417,
-      "Re_header": 641.0481687918834,
-      "dyn_header_over_dp_channel": 0.0011760574686194131
-    }
+   "U": {
+    "layout": "U",
+    "share": [
+     0.33345865071972974,
+     0.333308266464052,
+     0.33323308281763486
+    ],
+    "maldistribution_pct": 0.06767037062837812,
+    "dp_total_Pa": 4640.016389958556,
+    "v_header": 0.1027221366204417,
+    "Re_header": 641.0481687918834,
+    "dyn_header_over_dp_channel": 0.0011760574686194131
+   },
+   "Z": {
+    "layout": "Z",
+    "share": [
+     0.3333458667686821,
+     0.3333082664640519,
+     0.33334586676868233
+    ],
+    "maldistribution_pct": 0.011280091389105976,
+    "dp_total_Pa": 4640.016742430338,
+    "v_header": 0.1027221366204417,
+    "Re_header": 641.0481687918834,
+    "dyn_header_over_dp_channel": 0.0011760574686194131
+   }
   },
   "dp_module_Pa": 4769.966365810654,
   "pump_W": 0.6359955154414205,
+  "filler": "air",
   "thermal": {
-    "1C_air": {
-      "Q_cell_W": 0.5,
-      "Q_module_W": 92.0,
-      "T_can_max": 40.433502459240664,
-      "T_can_min": 25.7891912230156,
-      "T_core_max": 41.57032348132563,
-      "spread_can": 14.644311236225064,
-      "T_max_cooled": 26.992998328191433,
-      "T_max_uncooled": 40.433502459240664,
-      "energy_balance_err": -6.178632484870436e-16,
-      "T_out": [
-        25.43712981804304,
-        25.29332681785478,
-        25.43712981804304
-      ]
-    },
-    "2C_air": {
-      "Q_cell_W": 2.0,
-      "Q_module_W": 368.0,
-      "T_can_max": 86.73400983696264,
-      "T_can_min": 28.1567648920624,
-      "T_core_max": 91.2812939253025,
-      "spread_can": 58.577244944900244,
-      "T_max_cooled": 32.97199331276572,
-      "T_max_uncooled": 86.73400983696264,
-      "energy_balance_err": -1.544658121217609e-16,
-      "T_out": [
-        26.748519272172164,
-        26.173307271419127,
-        26.748519272172164
-      ]
-    },
-    "3C_air": {
-      "Q_cell_W": 4.5,
-      "Q_module_W": 828.0,
-      "T_can_max": 163.90152213316594,
-      "T_can_min": 32.1027210071404,
-      "T_core_max": 174.13291133193064,
-      "spread_can": 131.79880112602552,
-      "T_max_cooled": 42.93698495372287,
-      "T_max_uncooled": 163.90152213316594,
-      "energy_balance_err": 0.0,
-      "T_out": [
-        28.93416836238737,
-        27.639941360693033,
-        28.934168362387368
-      ]
-    },
-    "1C_potting": {
-      "Q_cell_W": 0.5,
-      "Q_module_W": 92.0,
-      "T_can_max": 27.488277199348747,
-      "T_can_min": 25.790231224542417,
-      "T_core_max": 28.625098221433714,
-      "spread_can": 1.6980459748063303,
-      "T_max_cooled": 26.989058474481205,
-      "T_max_uncooled": 27.488277199348747,
-      "energy_balance_err": 1.544658121217609e-15,
-      "T_out": [
-        25.433021632337308,
-        25.301544116150154,
-        25.433021632337308
-      ]
-    },
-    "2C_potting": {
-      "Q_cell_W": 2.0,
-      "Q_module_W": 368.0,
-      "T_can_max": 34.953108797394975,
-      "T_can_min": 28.160924898169664,
-      "T_core_max": 39.50039288573484,
-      "spread_can": 6.792183899225311,
-      "T_max_cooled": 32.956233897924804,
-      "T_max_uncooled": 34.953108797394975,
-      "energy_balance_err": 1.544658121217609e-16,
-      "T_out": [
-        26.732086529349235,
-        26.206176464600613,
-        26.732086529349235
-      ]
-    },
-    "3C_potting": {
-      "Q_cell_W": 4.5,
-      "Q_module_W": 828.0,
-      "T_can_max": 47.39449479413871,
-      "T_can_min": 32.112081020881746,
-      "T_core_max": 57.62588399290341,
-      "spread_can": 15.282413773256962,
-      "T_max_cooled": 42.90152627033082,
-      "T_max_uncooled": 47.39449479413871,
-      "energy_balance_err": 2.7460588821646383e-16,
-      "T_out": [
-        28.89719469103578,
-        27.713897045351377,
-        28.89719469103578
-      ]
-    }
+   "1C_air": {
+    "C_rate": 1.0,
+    "filler": "air",
+    "Q_cell_W": 0.5,
+    "T_can_max": 40.433502459240664,
+    "T_max_cooled": 26.992998328191433,
+    "T_max_uncooled": 40.433502459240664,
+    "T_can_far_side_cooled": 28.155724480968164,
+    "T_core_cooled_2d": 28.96464126329358,
+    "T_core_outer_1d": 41.57032348132563,
+    "T_core_max_1d": 41.57032348132563,
+    "T_hot": 41.57032348132563,
+    "T_surface_max": 40.433502459240664,
+    "valid": true,
+    "energy_balance_err": -6.178632484870436e-16,
+    "R_cf": 1.565356855669482,
+    "R_core_2d": 3.9432858702042948,
+    "R_surf_2d": 2.3254523055534637
+   },
+   "2C_air": {
+    "C_rate": 2.0,
+    "filler": "air",
+    "Q_cell_W": 2.0,
+    "T_can_max": 86.73400983696264,
+    "T_max_cooled": 32.97199331276572,
+    "T_max_uncooled": 86.73400983696264,
+    "T_can_far_side_cooled": 37.62289792387264,
+    "T_core_cooled_2d": 40.85856505317431,
+    "T_core_outer_1d": 91.2812939253025,
+    "T_core_max_1d": 91.2812939253025,
+    "T_hot": 91.2812939253025,
+    "T_surface_max": 86.73400983696264,
+    "valid": false,
+    "energy_balance_err": -1.544658121217609e-16,
+    "R_cf": 1.565356855669482,
+    "R_core_2d": 3.9432858702042948,
+    "R_surf_2d": 2.3254523055534637
+   },
+   "3C_air": {
+    "C_rate": 3.0,
+    "filler": "air",
+    "Q_cell_W": 4.5,
+    "T_can_max": 163.90152213316594,
+    "T_max_cooled": 42.93698495372287,
+    "T_max_uncooled": 163.90152213316594,
+    "T_can_far_side_cooled": 53.40152032871346,
+    "T_core_cooled_2d": 60.68177136964219,
+    "T_core_outer_1d": 174.13291133193064,
+    "T_core_max_1d": 174.13291133193064,
+    "T_hot": 174.13291133193064,
+    "T_surface_max": 163.90152213316594,
+    "valid": false,
+    "energy_balance_err": 0.0,
+    "R_cf": 1.565356855669482,
+    "R_core_2d": 3.9432858702042948,
+    "R_surf_2d": 2.3254523055534637
+   },
+   "1C_potting": {
+    "C_rate": 1.0,
+    "filler": "potting",
+    "Q_cell_W": 0.5,
+    "T_can_max": 27.488277199348747,
+    "T_max_cooled": 26.989058474481205,
+    "T_max_uncooled": 27.488277199348747,
+    "T_can_far_side_cooled": 28.151784627257936,
+    "T_core_cooled_2d": 28.96070140958335,
+    "T_core_outer_1d": 28.625098221433714,
+    "T_core_max_1d": 28.625098221433714,
+    "T_hot": 28.96070140958335,
+    "T_surface_max": 28.151784627257936,
+    "valid": true,
+    "energy_balance_err": 1.544658121217609e-15,
+    "R_cf": 1.565356855669482,
+    "R_core_2d": 3.9432858702042948,
+    "R_surf_2d": 2.3254523055534637
+   },
+   "2C_potting": {
+    "C_rate": 2.0,
+    "filler": "potting",
+    "Q_cell_W": 2.0,
+    "T_can_max": 34.953108797394975,
+    "T_max_cooled": 32.956233897924804,
+    "T_max_uncooled": 34.953108797394975,
+    "T_can_far_side_cooled": 37.60713850903173,
+    "T_core_cooled_2d": 40.842805638333395,
+    "T_core_outer_1d": 39.50039288573484,
+    "T_core_max_1d": 39.50039288573484,
+    "T_hot": 40.842805638333395,
+    "T_surface_max": 37.60713850903173,
+    "valid": true,
+    "energy_balance_err": 1.544658121217609e-16,
+    "R_cf": 1.565356855669482,
+    "R_core_2d": 3.9432858702042948,
+    "R_surf_2d": 2.3254523055534637
+   },
+   "3C_potting": {
+    "C_rate": 3.0,
+    "filler": "potting",
+    "Q_cell_W": 4.5,
+    "T_can_max": 47.39449479413871,
+    "T_max_cooled": 42.90152627033082,
+    "T_max_uncooled": 47.39449479413871,
+    "T_can_far_side_cooled": 53.36606164532141,
+    "T_core_cooled_2d": 60.64631268625014,
+    "T_core_outer_1d": 57.62588399290341,
+    "T_core_max_1d": 57.62588399290341,
+    "T_hot": 60.64631268625014,
+    "T_surface_max": 53.36606164532141,
+    "valid": false,
+    "energy_balance_err": 2.7460588821646383e-16,
+    "R_cf": 1.565356855669482,
+    "R_core_2d": 3.9432858702042948,
+    "R_surf_2d": 2.3254523055534637
+   }
   },
   "contact": {
-    "a_mm": 1.7684739183827394,
-    "contact_width_mm": 3.5369478367654787,
-    "A_contact_mm2": 198.06907885886682,
-    "contact_fraction_of_can": 0.04288935098509806,
-    "fin_eff": 0.6554786009688178,
-    "A_eff_mm2": 863.2774057961885,
-    "R_pad": 0.6725647762981063,
-    "R_wall": 0.012621859072618615,
-    "R_conv": 0.880170220298757,
-    "R_total": 1.565356855669482
+   "a_mm": 1.7684739183827394,
+   "contact_width_mm": 3.5369478367654787,
+   "A_contact_mm2": 198.06907885886682,
+   "contact_fraction_of_can": 0.04288935098509806,
+   "fin_eff": 0.6554786009688178,
+   "A_eff_mm2": 863.2774057961885,
+   "R_pad": 0.6725647762981063,
+   "R_wall": 0.012621859072618615,
+   "R_conv": 0.880170220298757,
+   "R_total": 1.565356855669482
+  },
+  "cell_interior_2d": {
+   "R_core_2d": 3.9432858702042948,
+   "R_surf_2d": 2.3254523055534637,
+   "R_core_1d_uniform": 2.273642044169933,
+   "R_extra_core": 1.6696438260343616,
+   "contact_fraction": 0.053611688731372585,
+   "energy_balance_err": 6.574363276001804e-11
   },
   "gap_R_KperW": {
-    "air": 26.88100826209846,
-    "potting": 0.9984374497350856
+   "air": 26.88100826209846,
+   "potting": 0.9984374497350856
   },
-  "core_rise_2C_K": 4.547284088339866,
+  "core_rise_1d_2C_K": 4.547284088339866,
   "transient_outer_row_2C_30min_K": {
-    "air": 32.71566473679875,
-    "potting": 1.9968748994485632
+   "air": 32.71566473679875,
+   "potting": 1.9968748994485632
   },
   "tau_outer_row_s": {
-    "air": 1919.3039899138303,
-    "potting": 71.28843391108512
+   "air": 1919.3039899138303,
+   "potting": 71.28843391108512
   },
-  "wall_as_modelled": {
-    "p_Pa": 200000.0,
-    "t_mm": 0.4,
-    "span_mm": 55.2,
-    "sigma_MPa": 1904.4000000000005,
-    "w_mm": 11.709374796000006,
-    "w_over_t": 29.27343699000001,
-    "gap_mm": 1.2,
-    "b_max_mm_H14": 10.770329614269007,
-    "util_H14": 26.26758620689656,
-    "b_max_mm_O": 5.656854249492381,
-    "util_O": 95.22000000000003
-  },
-  "wall_1bar": {
-    "p_Pa": 100000.0,
-    "t_mm": 0.4,
-    "span_mm": 55.2,
-    "sigma_MPa": 952.2000000000003,
-    "w_mm": 5.854687398000003,
-    "w_over_t": 14.636718495000006,
-    "gap_mm": 1.2,
-    "b_max_mm_H14": 15.231546211727817,
-    "util_H14": 13.13379310344828,
-    "b_max_mm_O": 8.0,
-    "util_O": 47.610000000000014
+  "wall": {
+   "p_Pa": 200000.0,
+   "t_mm": 0.4,
+   "span_mm": 55.2,
+   "sigma_MPa": 1904.4000000000005,
+   "w_mm": 11.709374796000006,
+   "w_over_t": 29.27343699000001,
+   "gap_mm": 1.2,
+   "b_max_mm_H14": 10.770329614269007,
+   "util_H14": 26.26758620689656,
+   "b_max_mm_O": 5.656854249492381,
+   "util_O": 95.22000000000003
   },
   "mass": {
-    "kg": {
-      "cells": 12.512,
-      "ribbons": 0.19199980800000002,
-      "headers": 0.20010802850334053,
-      "base": 0.7980840318346393,
-      "endplates": 0.9487584,
-      "busbars": 0.44640980028923644,
-      "holders": 0.14163445650100207,
-      "pads": 0.260064,
-      "coolant": 0.342639652746173
-    },
-    "total_kg": 15.841698177874392,
-    "cell_mass_fraction": 0.7898143153285878,
-    "Wh_per_kg": 209.06849523403795,
-    "envelope_mm": {
-      "x": 177.21023888325766,
-      "y": 556.0,
-      "z": 79.0
-    },
-    "Wh_per_L": 425.5000683899704,
-    "coolant_volume_mL": 322.57185007046843
+   "kg": {
+    "cells": 12.512,
+    "base": 0.7980838567199998,
+    "holders": 0.14163436019495154,
+    "busbars": 0.44640981273600006,
+    "ribbons": 0.19199980799999958,
+    "pads": 0.260064,
+    "headers": 0.19849835052000012,
+    "endplates": 0.9487583999999999,
+    "coolant": 0.342639652746173
+   },
+   "total_kg": 15.840088240917124,
+   "cell_mass_fraction": 0.7898945895818803,
+   "Wh_per_kg": 209.08974430108597,
+   "envelope_mm": {
+    "x": 177.21023888325766,
+    "y": 556.0,
+    "z": 79.0
+   },
+   "Wh_per_L": 425.5000683899704,
+   "coolant_volume_mL": 322.57185007046843,
+   "volumes_mm3": {
+    "cells": 4461124.399950566,
+    "base": 295586.6135999999,
+    "holders": 118028.63349579294,
+    "busbars": 165336.96768,
+    "ribbons": 71111.03999999983,
+    "pads": 86688.0,
+    "headers": 73517.90760000004,
+    "endplates": 351391.99999999994
+   },
+   "note": "envelope = base plate footprint x height; the V2 port stubs (15 mm) are not counted"
+  },
+  "developing_flow_band": {
+   "1C": 41.544147288799344,
+   "2C": 91.17658915519738,
+   "3C": 173.8973255991941
   }
+ },
+ "v2": {
+  "version": "v2",
+  "module": {
+   "n_parallel": 46,
+   "n_series": 4,
+   "n_cells": 184,
+   "V_nom": 14.4,
+   "Ah": 230.0,
+   "kWh": 3.312
+  },
+  "heat": [
+   {
+    "C_rate": 1.0,
+    "I_cell_A": 5.0,
+    "Q_cell_W": 0.5,
+    "Q_module_W": 92.0
+   },
+   {
+    "C_rate": 2.0,
+    "I_cell_A": 10.0,
+    "Q_cell_W": 2.0,
+    "Q_module_W": 368.0
+   },
+   {
+    "C_rate": 3.0,
+    "I_cell_A": 15.0,
+    "Q_cell_W": 4.5,
+    "Q_module_W": 828.0
+   }
+  ],
+  "channel": {
+   "Q_total_Lpm": 4.0,
+   "Q_ch_m3s": 2.2222222222222223e-05,
+   "m_dot_ch": 0.02360470854418054,
+   "A": 6.192e-06,
+   "Dh": 0.0019471698113207546,
+   "alpha": 0.2325581395348837,
+   "v": 0.3588860178007465,
+   "Re": 235.18538687333253,
+   "Pr": 26.85941516496454,
+   "L_hydro": 0.02289729426917728,
+   "L_therm": 0.6150079329301958,
+   "x_star": 0.04211327791594468,
+   "Gz": 23.745480035914895,
+   "fRe": 18.511822307294285,
+   "Nu_fd": 5.466190975435438,
+   "Nu_dev": 8.151752587093448,
+   "h_fd": 1101.137934955552,
+   "h_dev": 1190.3201180242218,
+   "dp_friction": 5729.530033947981,
+   "dp_developing": 46.10564841261123,
+   "dp_minor": 102.6090098203514,
+   "dp_channel": 5878.244692180943
+  },
+  "manifold": {
+   "U": {
+    "layout": "U",
+    "share": [
+     0.33343366084095155,
+     0.3333132656570305,
+     0.33325307350102235
+    ],
+    "maldistribution_pct": 0.054176201978808784,
+    "dp_total_Pa": 5734.2826074735785,
+    "v_header": 0.1027221366204417,
+    "Re_header": 641.0481687918834,
+    "dyn_header_over_dp_channel": 0.0009533702342511814
+   },
+   "Z": {
+    "layout": "Z",
+    "share": [
+     0.33334336717098706,
+     0.3333132656570306,
+     0.33334336717098706
+    ],
+    "maldistribution_pct": 0.009030454186945746,
+    "dp_total_Pa": 5734.339364972157,
+    "v_header": 0.1027221366204417,
+    "Re_header": 641.0481687918834,
+    "dyn_header_over_dp_channel": 0.0009533702342511814
+   }
+  },
+  "dp_module_Pa": 5883.05402320512,
+  "pump_W": 0.784407203094016,
+  "filler": "potting",
+  "thermal": {
+   "1C_potting": {
+    "C_rate": 1.0,
+    "filler": "potting",
+    "Q_cell_W": 0.5,
+    "T_can_max": 26.97639875773,
+    "T_max_cooled": 26.477180032862453,
+    "T_max_uncooled": 26.97639875773,
+    "T_can_far_side_cooled": 27.595203484569165,
+    "T_core_cooled_2d": 28.404758144042685,
+    "T_core_outer_1d": 28.113219779814965,
+    "T_core_max_1d": 28.113219779814965,
+    "T_hot": 28.404758144042685,
+    "T_surface_max": 27.595203484569165,
+    "valid": true,
+    "energy_balance_err": -3.39824786667874e-15,
+    "R_cf": 1.054858354922158,
+    "R_core_2d": 3.855156222360462,
+    "R_surf_2d": 2.236046903413421
+   },
+   "2C_potting": {
+    "C_rate": 2.0,
+    "filler": "potting",
+    "Q_cell_W": 2.0,
+    "T_can_max": 32.90559503091999,
+    "T_max_cooled": 30.90872013144981,
+    "T_max_uncooled": 32.90559503091999,
+    "T_can_far_side_cooled": 35.38081393827665,
+    "T_core_cooled_2d": 38.61903257617074,
+    "T_core_outer_1d": 37.452879119259855,
+    "T_core_max_1d": 37.452879119259855,
+    "T_hot": 38.61903257617074,
+    "T_surface_max": 35.38081393827665,
+    "valid": true,
+    "energy_balance_err": -9.267948727305654e-16,
+    "R_cf": 1.054858354922158,
+    "R_core_2d": 3.855156222360462,
+    "R_surf_2d": 2.236046903413421
+   },
+   "3C_potting": {
+    "C_rate": 3.0,
+    "filler": "potting",
+    "Q_cell_W": 4.5,
+    "T_can_max": 42.78758881956997,
+    "T_max_cooled": 38.29462029576208,
+    "T_max_uncooled": 42.78758881956997,
+    "T_can_far_side_cooled": 48.356831361122474,
+    "T_core_cooled_2d": 55.64282329638416,
+    "T_core_outer_1d": 53.018978018334664,
+    "T_core_max_1d": 53.018978018334664,
+    "T_hot": 55.64282329638416,
+    "T_surface_max": 48.356831361122474,
+    "valid": true,
+    "energy_balance_err": -5.492117764329277e-16,
+    "R_cf": 1.054858354922158,
+    "R_core_2d": 3.855156222360462,
+    "R_surf_2d": 2.236046903413421
+   }
+  },
+  "contact": {
+   "a_mm": 2.162030295809936,
+   "contact_width_mm": 4.324060591619872,
+   "A_contact_mm2": 242.14739313071286,
+   "contact_fraction_of_can": 0.0524339518007747,
+   "fin_eff": 0.7080344292983697,
+   "A_eff_mm2": 1050.7682180077588,
+   "R_pad": 0.18026026630758,
+   "R_wall": 0.010324290374047028,
+   "R_conv": 0.864273798240531,
+   "R_total": 1.054858354922158
+  },
+  "cell_interior_2d": {
+   "R_core_2d": 3.855156222360462,
+   "R_surf_2d": 2.236046903413421,
+   "R_core_1d_uniform": 2.273642044169933,
+   "R_extra_core": 1.5815141781905289,
+   "contact_fraction": 0.06554243975096839,
+   "energy_balance_err": 6.422240517167666e-11
+  },
+  "gap_R_KperW": {
+   "air": 26.88100826209846,
+   "potting": 0.9984374497350856
+  },
+  "core_rise_1d_2C_K": 4.547284088339866,
+  "transient_outer_row_2C_30min_K": {
+   "air": 32.71566473679875,
+   "potting": 1.9968748994485632
+  },
+  "tau_outer_row_s": {
+   "air": 1919.3039899138303,
+   "potting": 71.28843391108512
+  },
+  "wall": {
+   "p_Pa": 200000.0,
+   "t_mm": 0.4,
+   "span_mm": 5.16,
+   "sigma_MPa": 16.641000000000002,
+   "w_mm": 0.0008940796349967397,
+   "w_over_t": 0.002235199087491849,
+   "gap_mm": 1.2,
+   "b_max_mm_H14": 10.770329614269007,
+   "util_H14": 0.22953103448275863,
+   "b_max_mm_O": 5.656854249492381,
+   "util_O": 0.8320500000000001
+  },
+  "mass": {
+   "kg": {
+    "cells": 12.512,
+    "base": 0.8010113567465565,
+    "holders": 0.14487502646427877,
+    "busbars": 0.44640980028923644,
+    "ribbons": 0.21012566399999952,
+    "pads": 0.24499412521643016,
+    "headers": 0.19896490813345682,
+    "ports": 0.0022902210444669647,
+    "potting": 2.3076720513146567,
+    "endplates": 0.9487583999999999,
+    "coolant": 0.33640491049426535
+   },
+   "total_kg": 18.153506463703348,
+   "cell_mass_fraction": 0.6892332357397101,
+   "Wh_per_kg": 182.44409181345267,
+   "envelope_mm": {
+    "x": 177.86023553315766,
+    "y": 556.0,
+    "z": 79.0
+   },
+   "Wh_per_L": 423.9450630333394,
+   "coolant_volume_mL": 316.70226572203865,
+   "volumes_mm3": {
+    "cells": 4461124.399950566,
+    "base": 296670.872869095,
+    "holders": 120729.1887202323,
+    "busbars": 165336.96307008757,
+    "ribbons": 77824.31999999982,
+    "pads": 81664.70840547672,
+    "headers": 73690.70671609511,
+    "ports": 848.2300164692462,
+    "potting": 1442295.0320716603,
+    "endplates": 351391.99999999994
+   },
+   "note": "envelope = base plate footprint x height; the V2 port stubs (15 mm) are not counted"
+  },
+  "developing_flow_band": {
+   "1C": 28.352640299087902,
+   "2C": 38.41056119635162,
+   "3C": 55.17376269179115
+  }
+ },
+ "evolution": [
+  {
+   "stage": "S0",
+   "change": "V1 as designed: air gaps, 3 W/m-K pad at 30 %, single slot",
+   "status": "built (V1)",
+   "R_cf_KperW": 1.565356855669482,
+   "T_surface_max_2C": 86.73400983696264,
+   "T_hot_2C": 91.2812939253025,
+   "T_surface_max_3C": 163.90152213316594,
+   "T_hot_3C": 174.13291133193064,
+   "dp_ribbon_kPa": 4.765195297598064,
+   "wall_util_O": 95.22000000000003
+  },
+  {
+   "stage": "S1",
+   "change": "+ potting between the cells",
+   "status": "analysis variant",
+   "R_cf_KperW": 1.565356855669482,
+   "T_surface_max_2C": 37.60713850903173,
+   "T_hot_2C": 40.842805638333395,
+   "T_surface_max_3C": 53.36606164532141,
+   "T_hot_3C": 60.64631268625014,
+   "dp_ribbon_kPa": 4.765195297598064,
+   "wall_util_O": 95.22000000000003
+  },
+  {
+   "stage": "S2",
+   "change": "+ 8 W/m-K pad at 45 % compression",
+   "status": "analysis variant",
+   "R_cf_KperW": 1.0391292978214672,
+   "T_surface_max_2C": 35.317662859681484,
+   "T_hot_2C": 38.55588149757557,
+   "T_surface_max_3C": 48.21474143428335,
+   "T_hot_3C": 55.50073336954503,
+   "dp_ribbon_kPa": 4.765195297598064,
+   "wall_util_O": 95.22000000000003
+  },
+  {
+   "stage": "S3",
+   "change": "+ multiport ribbon, Z-flow ports, 1 mm edge gap = Geometry V2",
+   "status": "built (V2)",
+   "R_cf_KperW": 1.054858354922158,
+   "T_surface_max_2C": 35.38081393827665,
+   "T_hot_2C": 38.61903257617074,
+   "T_surface_max_3C": 48.356831361122474,
+   "T_hot_3C": 55.64282329638416,
+   "dp_ribbon_kPa": 5.878244692180943,
+   "wall_util_O": 0.8320500000000001
+  }
+ ],
+ "tornado_v2_3C": {
+  "C_rate": 3.0,
+  "metric": "T_hot",
+  "base": 55.64282329638416,
+  "rows": [
+   {
+    "param": "cell.R_dc_mOhm",
+    "label": "Cell DC resistance R_dc",
+    "base_value": 20.0,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 40.32141164819208,
+    "T_high": 70.96423494457625,
+    "swing_K": 30.642823296384165,
+    "note": "ASSUMED 20 mOhm"
+   },
+   {
+    "param": "cell.k_radial",
+    "label": "Jelly-roll k, through layers",
+    "base_value": 0.5,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 67.56469164875332,
+    "T_high": 51.33802613974181,
+    "swing_K": 16.226665509011518,
+    "note": "literature 0.2-1.0"
+   },
+   {
+    "param": "model.h_factor",
+    "label": "Convection coefficient h",
+    "base_value": 1.0,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 61.75689163881112,
+    "T_high": 53.52653334710474,
+    "swing_K": 8.23035829170638,
+    "note": "correlation"
+   },
+   {
+    "param": "coolant.flow_Lpm",
+    "label": "Coolant flow",
+    "base_value": 4.0,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 59.35354953868362,
+    "T_high": 54.38713161665961,
+    "swing_K": 4.966417922024014,
+    "note": "operating choice"
+   },
+   {
+    "param": "cell.k_axial",
+    "label": "Jelly-roll k, along layers",
+    "base_value": 30.0,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 57.293167197292874,
+    "T_high": 54.7720103642952,
+    "swing_K": 2.5211568329976757,
+    "note": "literature 20-40"
+   },
+   {
+    "param": "pad.compression",
+    "label": "Pad compression",
+    "base_value": 0.45,
+    "low_factor": 0.6666666666666666,
+    "high_factor": 1.3333333333333333,
+    "T_low": 56.96888955567202,
+    "T_high": 54.66624843085087,
+    "swing_K": 2.3026411248211502,
+    "note": "physical range 30-60 %"
+   },
+   {
+    "param": "pad.k",
+    "label": "Gap-pad conductivity",
+    "base_value": 8.0,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 57.27032971974561,
+    "T_high": 55.100069988213995,
+    "swing_K": 2.1702597315316154,
+    "note": "datasheet class"
+   },
+   {
+    "param": "interstitial.potting_k",
+    "label": "Potting conductivity",
+    "base_value": 0.7,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 57.52417966688358,
+    "T_high": 55.63698383792095,
+    "swing_K": 1.887195828962632,
+    "note": "product class"
+   }
+  ]
+ },
+ "tornado_v2_2C": {
+  "C_rate": 2.0,
+  "metric": "T_hot",
+  "base": 38.61903257617074,
+  "rows": [
+   {
+    "param": "cell.R_dc_mOhm",
+    "label": "Cell DC resistance R_dc",
+    "base_value": 20.0,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 31.80951628808537,
+    "T_high": 45.428548864256115,
+    "swing_K": 13.619032576170746,
+    "note": "ASSUMED 20 mOhm"
+   },
+   {
+    "param": "cell.k_radial",
+    "label": "Jelly-roll k, through layers",
+    "base_value": 0.5,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 43.917640732779255,
+    "T_high": 36.7057893954408,
+    "swing_K": 7.211851337338452,
+    "note": "literature 0.2-1.0"
+   },
+   {
+    "param": "model.h_factor",
+    "label": "Convection coefficient h",
+    "base_value": 1.0,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 41.33639628391605,
+    "T_high": 37.678459265379885,
+    "swing_K": 3.657937018536167,
+    "note": "correlation"
+   },
+   {
+    "param": "coolant.flow_Lpm",
+    "label": "Coolant flow",
+    "base_value": 4.0,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 40.26824423941495,
+    "T_high": 38.060947385182054,
+    "swing_K": 2.2072968542328937,
+    "note": "operating choice"
+   },
+   {
+    "param": "cell.k_axial",
+    "label": "Jelly-roll k, along layers",
+    "base_value": 30.0,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 39.35251875435239,
+    "T_high": 38.23200460635342,
+    "swing_K": 1.1205141479989678,
+    "note": "literature 20-40"
+   },
+   {
+    "param": "pad.compression",
+    "label": "Pad compression",
+    "base_value": 0.45,
+    "low_factor": 0.6666666666666666,
+    "high_factor": 1.3333333333333333,
+    "T_low": 39.20839535807645,
+    "T_high": 38.184999302600396,
+    "swing_K": 1.0233960554760557,
+    "note": "physical range 30-60 %"
+   },
+   {
+    "param": "pad.k",
+    "label": "Gap-pad conductivity",
+    "base_value": 8.0,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 39.34236876433139,
+    "T_high": 38.377808883650665,
+    "swing_K": 0.9645598806807243,
+    "note": "datasheet class"
+   },
+   {
+    "param": "interstitial.potting_k",
+    "label": "Potting conductivity",
+    "base_value": 0.7,
+    "low_factor": 0.5,
+    "high_factor": 1.5,
+    "T_low": 39.45519096305937,
+    "T_high": 38.61643726129821,
+    "swing_K": 0.8387537017611635,
+    "note": "product class"
+   }
+  ]
+ },
+ "flow_decomposition_3C": {
+  "v1": [
+   {
+    "flow_Lpm": 4.0,
+    "h_W_m2K": 1316.0820171769194,
+    "Re": 265.2090532826941,
+    "T_in": 25.0,
+    "coolant_rise": 3.848773252695171,
+    "cell_to_coolant": 14.0882117010277,
+    "cell_interior_2d": 17.744786415919325,
+    "T_hot_cooled": 60.68177136964219,
+    "dp_Pa": 4765.195297598064,
+    "pump_W": 0.6353593730130752
+   },
+   {
+    "flow_Lpm": 8.0,
+    "h_W_m2K": 1316.0820171769194,
+    "Re": 530.4181065653881,
+    "T_in": 25.0,
+    "coolant_rise": 1.925893537518558,
+    "cell_to_coolant": 14.08821170102549,
+    "cell_interior_2d": 17.744786415919325,
+    "T_hot_cooled": 58.75889165446337,
+    "dp_Pa": 9790.28984195676,
+    "pump_W": 2.610743957855136
+   }
+  ],
+  "v2": [
+   {
+    "flow_Lpm": 4.0,
+    "h_W_m2K": 1101.137934955552,
+    "Re": 235.18538687333253,
+    "T_in": 25.0,
+    "coolant_rise": 3.8008950997926227,
+    "cell_to_coolant": 9.493725195969457,
+    "cell_interior_2d": 17.348203000622078,
+    "T_hot_cooled": 55.64282329638416,
+    "dp_Pa": 5878.244692180943,
+    "pump_W": 0.7837659589574592
+   },
+   {
+    "flow_Lpm": 8.0,
+    "h_W_m2K": 1101.137934955552,
+    "Re": 470.37077374666507,
+    "T_in": 25.0,
+    "coolant_rise": 1.9133252088735162,
+    "cell_to_coolant": 9.493725194418857,
+    "cell_interior_2d": 17.348203000622078,
+    "T_hot_cooled": 53.75525340391445,
+    "dp_Pa": 12053.918700827811,
+    "pump_W": 3.21437832022075
+   }
+  ]
+ },
+ "radiation_v1_2C": {
+  "eps": 0.8,
+  "eps_eff": 0.6666666666666667,
+  "T_mean_K": 333.00300157486413,
+  "h_rad": 5.583736470959026,
+  "A_face_m2": 0.001539380400258999,
+  "G_rad_W_K": 0.008595494483605675,
+  "G_air_W_K": 0.03720098555268757,
+  "ratio": 0.2310555582306259,
+  "rise_reduction_factor": 0.8123110231006
+ },
+ "conduction2d": {
+  "grid_study_v1": {
+   "grids_nr_ntheta": [
+    [
+     35,
+     180
+    ],
+    [
+     70,
+     360
+    ],
+    [
+     140,
+     720
+    ]
+   ],
+   "R_core_2d": [
+    3.9755475022668887,
+    3.9432858702042948,
+    3.937375243320467
+   ],
+   "gci": {
+    "r21": 2.0,
+    "r32": 2.0,
+    "p": 2.448436367359837,
+    "phi_ext21": 3.9360494680825653,
+    "e_a21": 0.0015011591526244898,
+    "e_ext21": 0.00033682890640796275,
+    "GCI_fine21": 0.000420894363621652,
+    "GCI_medium32": 0.002293899795728703,
+    "phi_ext32": 3.9360494680825653,
+    "asymptotic_ratio": 0.9985010909484173,
+    "oscillatory": false
+   }
+  },
+  "wrap_estimate": [
+   {
+    "half_angle_deg": 12.0,
+    "wrap_deg": 24.0,
+    "R_core_2d": 3.8538285213967343,
+    "R_surf_2d": 2.234698475497585,
+    "R_core_1d_uniform": 2.273642044169933,
+    "R_extra_core": 1.580186477226801,
+    "contact_fraction": 0.06666666666666668,
+    "energy_balance_err": 6.411893238578159e-11
+   },
+   {
+    "half_angle_deg": 30.0,
+    "wrap_deg": 60.0,
+    "R_core_2d": 3.313218762007257,
+    "R_surf_2d": 1.673394054254593,
+    "R_core_1d_uniform": 2.273642044169933,
+    "R_extra_core": 1.0395767178373236,
+    "contact_fraction": 0.16666666666666666,
+    "energy_balance_err": 5.48003864508928e-11
+   },
+   {
+    "half_angle_deg": 45.0,
+    "wrap_deg": 90.0,
+    "R_core_2d": 3.0274856637455008,
+    "R_surf_2d": 1.3583283036597786,
+    "R_core_1d_uniform": 2.273642044169933,
+    "R_extra_core": 0.7538436195755676,
+    "contact_fraction": 0.25,
+    "energy_balance_err": 4.9918513767011063e-11
+   },
+   {
+    "half_angle_deg": 60.0,
+    "wrap_deg": 120.0,
+    "R_core_2d": 2.817627149627987,
+    "R_surf_2d": 1.108613040208585,
+    "R_core_1d_uniform": 2.273642044169933,
+    "R_extra_core": 0.543985105458054,
+    "contact_fraction": 0.3333333333333333,
+    "energy_balance_err": 4.635603012559386e-11
+   }
+  ]
+ },
+ "validity_limit_C": 60.0
 }

@@ -1,0 +1,83 @@
+# =====================================================================
+#  Fluent case definition - every solver setting in one place.
+#  Read by cfd/pyfluent/setup_and_run.py. Justifications: docs/04_fluent_setup.md
+#  STATUS: written, NOT yet executed. Ansys Fluent 2025 R2, full licence.
+# =====================================================================
+
+solver:
+  version: "25.2.0"            # Fluent 2025 R2
+  precision: double            # Al/coolant conductivity ratio ~400, sub-mm layers
+  dimension: 3
+  type: pressure-based
+  time: steady                 # Model 5 switches to transient
+  processes: 16                # set to your core count
+
+models:
+  energy: true
+  viscous: laminar             # Re_slot 265 (V1) / 235 (V2 port), Re_header 641
+  gravity: false               # Ri = Gr/Re^2 ~ 6e-4
+  radiation: false             # enclosed; estimated 23 % of V1 air-gap conduction, see docs/04
+  gap_air_as_solid: true       # Ra ~ 5 in a 1 mm gap (onset 1708): no convection
+
+materials:
+  coolant:                     # 50/50 ethylene glycol-water, CoolProp INCOMP::MEG-50%, 2 bar
+    T_K:     [288.15, 298.15, 308.15, 318.15]
+    rho:     [1067.5, 1062.2, 1056.5, 1050.3]
+    cp:      [3285,   3338,   3388,   3436]
+    k:       [0.3861, 0.3922, 0.3984, 0.4046]
+    mu:      [4.376e-3, 3.156e-3, 2.384e-3, 1.872e-3]
+  cell:                        # homogenised 2170 jelly roll, one cylindrical-orthotropic zone per cell
+    rho: 2805                  # 68 g / 24.245 cm3
+    cp: 1050
+    k_radial: 0.5
+    k_tangential: 30.0
+    k_axial: 30.0
+  can:                         # optional shell conduction on cell walls (tests the 2D interior finding)
+    thickness_m: 0.25e-3
+    k: 50.0
+  aluminium_3003: {rho: 2730, cp: 893, k: 160}
+  aluminium_6061: {rho: 2700, cp: 896, k: 167}
+  gap_pad_v1: {rho: 3000, cp: 1000, k: 3.0}
+  gap_pad_v2: {rho: 3000, cp: 1000, k: 8.0}
+  holder_pc: {rho: 1200, cp: 1200, k: 0.2}
+  potting: {rho: 1600, cp: 1200, k: 0.7}
+  air_stagnant: {rho: 1.16, cp: 1007, k: 0.026}
+
+operating_points:              # module values; per-ribbon values derived in the script
+  flow_Lpm: [2.0, 4.0, 6.0]    # 4.0 = baseline
+  T_in_C: 25.0
+  C_rate: [1.0, 2.0, 3.0]
+  q_vol_W_m3: {"1C": 20623, "2C": 82490, "3C": 185603}   # I^2 R / V_cell, R_dc = 20 mOhm (ASSUMED)
+
+boundary_conditions:
+  inlet: {type: mass-flow-inlet}
+  outlet: {type: pressure-outlet, gauge_Pa: 0.0, backflow_T_C: 25.0}
+  pad_to_can_contact_m2K_W: 1.0e-4     # thin-wall contact resistance, sensitivity 0 .. 5e-4
+  external_walls: adiabatic            # sensitivity: h = 5 W/m2K to 25 C
+  symmetry_z35: true                   # valid only with the base plate removed (see docs/05 section 3)
+
+methods:
+  p_v_coupling: Coupled
+  pseudo_time: global-time-step
+  solid_time_scale_factor: 10          # solids lag the fluid in CHT
+  gradient: least-square-cell-based
+  pressure: second-order
+  momentum: second-order-upwind
+  energy: second-order-upwind
+  init: {method: hybrid, patch_solids_T_C: 30.0}
+
+convergence:
+  residuals: {continuity: 1.0e-5, x-velocity: 1.0e-6, y-velocity: 1.0e-6, z-velocity: 1.0e-6, energy: 1.0e-8}
+  monitors_flat_iterations: 200        # T_max cells, mass-weighted outlet T, inlet-outlet dp
+  energy_balance_rel: 1.0e-3           # |sum Q_source - net enthalpy out| / sum Q_source
+  mass_imbalance_rel: 1.0e-4
+
+mesh_budget_cells: 8.0e6               # what my workstation handles comfortably
+
+models_ladder:                         # cells_est from analysis/btms_sizing/mesh_budget.py (half models, +/-30 %)
+  M0: {name: unit strip (3 pitches), geometry: [v1, v2], cells_est: [0.21e6, 0.22e6], gci_meshes: [0.21e6, 0.71e6, 2.4e6], purpose: "R_cf, cell interior, GCI"}
+  M1: {name: ribbon strip (full length), geometry: [v1, v2], cells_est: [1.64e6, 1.72e6], purpose: "h(y), coolant rise, R_cf along the flow"}
+  M2: {name: outer-row strip, geometry: [v1], fillers: [air, potting], cells_est: [2.14e6], purpose: "outer-row penalty"}
+  M3: {name: module hydraulics (fluid only), geometry: [v1, v2], cells_est: [2.18e6, 2.27e6], purpose: "flow split, module dp"}
+  M4: {name: full module CHT, geometry: [v2], cells_est: [7.35e6], purpose: "whole-module check of V2"}
+  M5: {name: transient 3C pulse, geometry: [v2], base: M1, purpose: "peak vs steady"}

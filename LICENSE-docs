@@ -1,0 +1,15 @@
+Documentation, figures, renders and written content in this repository
+(everything under docs/, the README, results/*.md and the case-study PDF) are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 Angad
+
+You are free to share and adapt this material for any purpose, including commercially, provided you give
+appropriate credit, provide a link to the license, and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source code (Python scripts, CAD scripts and parameter files) is licensed separately under the MIT License: see LICENSE.
+
+"Tesla" and "Model 3" are trademarks of Tesla, Inc. and are used only to identify the product that inspired this
+independent study. This license does not grant any rights to those trademarks.

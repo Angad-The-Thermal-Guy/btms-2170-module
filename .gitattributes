@@ -1,2 +1,11 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# CAD and binary assets: never touch line endings
+*.step binary
+*.stp binary
+*.stl binary
+*.sc binary
+*.glb binary
+*.gif binary
+*.png binary
+*.pdf binary

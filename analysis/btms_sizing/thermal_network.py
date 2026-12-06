@@ -46,7 +46,7 @@ def contact_resistance(p: dict, h: float) -> dict:
     m = math.sqrt(h / (k_al * G.wall))
     L_f = (G.pitch - w_c) / 2
     eta = math.tanh(m * L_f) / (m * L_f)
-    A_eff = (w_c + 2 * eta * L_f) * G.ch_h
+    A_eff = (w_c + 2 * eta * L_f) * G.h_wet            # V1: h_wet = 55.2 mm slot wall; V2: ports + web faces
     R_conv = 1 / (h * A_eff)
     return {"a_mm": a * 1e3, "contact_width_mm": w_c * 1e3, "A_contact_mm2": A_c * 1e6,
             "contact_fraction_of_can": A_c / (math.pi * G.D * G.H),
@@ -76,7 +76,8 @@ def solve(p: dict, C_rate: float = 2.0, flow_Lpm: float | None = None, filler: s
     T_in = p["coolant"]["T_in_C"]
     shares = manifold_solve(p, layout, flow_Lpm)["share"]
     chans = [channel(p, flow_Lpm, s) for s in shares]
-    hs = [c.h_fd if h_basis == "fd" else c.h_dev for c in chans]
+    h_factor = p.get("model", {}).get("h_factor", 1.0)        # sensitivity knob, 1.0 = correlation as published
+    hs = [(c.h_fd if h_basis == "fd" else c.h_dev) * h_factor for c in chans]
     Rc = [contact_resistance(p, h) for h in hs]
     Gc = [1 / r["R_total"] for r in Rc]
     mcp = [c.m_dot_ch * f.cp for c in chans]

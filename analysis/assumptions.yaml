@@ -1,0 +1,28 @@
+# Every non-public number in this project, in one place. The live values are in params/module*.yaml
+# (tagged ASSUMPTION there); this file records the basis and the range used in the sensitivity study.
+# Sensitivity results: results/tornado_v2_3C.csv, docs/images/fig_tornado_v2_3C.png
+
+cell:
+  R_dc_mOhm:      {value: 20.0, status: ASSUMED, basis: "typical 2170 NCA DC resistance, 25 C, mid SOC", sweep: [10, 30], swing_K_3C_v2: 30.6}
+  dUdT_mV_K:      {value: 0.0,  status: ASSUMED, basis: "irreversible heat only; reversible term changes sign with SOC", sweep: none}
+  mass_g:         {value: 68.0, status: ASSUMED, basis: "typical 2170", sweep: none}
+  k_radial:       {value: 0.5,  status: ASSUMED, basis: "literature 0.2-1.0 W/m-K", sweep: [0.25, 0.75], swing_K_3C_v2: 16.2}
+  k_axial:        {value: 30.0, status: ASSUMED, basis: "literature 20-40 W/m-K (along the layers)", sweep: [15, 45], swing_K_3C_v2: 2.5}
+  cp:             {value: 1050, status: ASSUMED, basis: "typical Li-ion cell", sweep: none}
+  can_t_mm:       {value: 0.25, status: ASSUMED, basis: "typical 0.2-0.3 mm", sweep: none}
+  can_k:          {value: 50.0, status: ASSUMED, basis: "nickel-plated steel", sweep: none}
+pad:
+  k_v1:           {value: 3.0,  status: ASSUMED, basis: "standard silicone gap pad", sweep: [1, 8]}
+  k_v2:           {value: 8.0,  status: ASSUMED, basis: "high-performance gap pad class", sweep: [4, 12], swing_K_3C_v2: 2.2}
+  compression_v1: {value: 0.30, status: ASSUMED, basis: "assembly assumption (CAD is tangent)", sweep: [0.15, 0.45]}
+  compression_v2: {value: 0.45, status: DESIGN, basis: "V2 modelled as a 0.225 mm imprint", sweep: [0.30, 0.60], swing_K_3C_v2: 2.3}
+potting:
+  k:              {value: 0.7,  status: ASSUMED, basis: "filled polyurethane class", sweep: [0.35, 1.05], swing_K_3C_v2: 1.9}
+  rho:            {value: 1600, status: ASSUMED, basis: "filled polyurethane class", sweep: none}
+coolant:
+  flow_Lpm:       {value: 4.0,  status: DESIGN, basis: "operating point", sweep: [2, 6], swing_K_3C_v2: 5.0}
+  design_pressure_bar: {value: 2.0, status: ASSUMED, basis: "typical coolant loop", sweep: none}
+model:
+  h_factor:       {value: 1.0,  status: CORRELATION, basis: "Shah & London fully developed Nu_H1", sweep: [0.5, 1.5], swing_K_3C_v2: 8.2}
+radiation:
+  emissivity:     {value: 0.8,  status: ASSUMED, basis: "bare or sleeved can; used for an estimate only"}

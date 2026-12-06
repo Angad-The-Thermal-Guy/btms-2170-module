@@ -1,0 +1,2041 @@
+{
+ "about": {
+  "design": "BTMS_module_S4P46_V2",
+  "format": "solidcraft/76",
+  "replay": "solidcraft-cli eval script.json (timeline.add steps need a build that reads this design format)",
+  "version": "0.53.0"
+ },
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "21",
+    "name": "cell_D",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "70",
+    "name": "cell_H",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "1",
+    "name": "cell_gap",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "cell_D + cell_gap",
+    "name": "cell_pitch",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "cell_pitch / 2",
+    "name": "row_offset",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "cell_pitch * sin(60 deg)",
+    "name": "row_spacing",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "23",
+    "name": "cells_per_row",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "2",
+    "name": "rows_per_grp",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "4",
+    "name": "N_series",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "2",
+    "name": "ribbon_t",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "0.4",
+    "name": "ribbon_wall",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "56",
+    "name": "ribbon_h",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "518",
+    "name": "ribbon_len",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "0.5",
+    "name": "pad_t",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "0.45",
+    "name": "pad_comp",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "pad_t * pad_comp",
+    "name": "pad_imprint",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "row_spacing + cell_D + 2 * pad_t + ribbon_t - 2 * pad_imprint",
+    "name": "brick_pitch",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "2",
+    "name": "holder_t",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "1",
+    "name": "busbar_t",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "3",
+    "name": "base_t",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "4",
+    "name": "endplate_t",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "14",
+    "name": "hdr_w",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "1.5",
+    "name": "hdr_wall",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "62",
+    "name": "hdr_h",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "1",
+    "name": "hdr_clear",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "10",
+    "name": "n_ports",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "0.4",
+    "name": "web_t",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "ribbon_t - 2 * ribbon_wall",
+    "name": "channel_w",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "ribbon_h - 2 * ribbon_wall",
+    "name": "channel_h",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "(channel_h - (n_ports - 1) * web_t) / n_ports",
+    "name": "port_h",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "(N_series - 1) * brick_pitch + row_spacing + cell_D",
+    "name": "hold_len",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "(cells_per_row - 1) * cell_pitch + row_offset + cell_D",
+    "name": "hold_w",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "1",
+    "name": "edge_gap",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "hold_len + 2 * edge_gap",
+    "name": "env_len",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "hold_w + 2 * edge_gap",
+    "name": "env_w",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "hold_len / 2 - cell_D / 2",
+    "name": "x_mid",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "hold_w / 2 - cell_D / 2",
+    "name": "y_mid",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "row_spacing + cell_D / 2 + pad_t - pad_imprint + ribbon_t / 2",
+    "name": "x_rib",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "-cell_D / 2 - hdr_clear - hdr_w / 2",
+    "name": "y_hdr_in",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "hold_w - cell_D / 2 + hdr_clear + hdr_w / 2",
+    "name": "y_hdr_out",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "10",
+    "name": "port_od",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "8",
+    "name": "port_id",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "15",
+    "name": "port_len",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "expression": "15",
+    "name": "port_inset",
+    "unit": "mm"
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "base": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "body_names": [
+      "CELL_A"
+     ],
+     "height": "cell_H",
+     "id": 1,
+     "name": "Cylinder1",
+     "operation": "new_body",
+     "param_names": [
+      "d1",
+      "d2"
+     ],
+     "radius": "cell_D / 2",
+     "requested_body_names": [
+      "CELL_A"
+     ],
+     "suppressed": false,
+     "type": "cylinder"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "base": [
+      "row_spacing",
+      "row_offset",
+      0.0
+     ],
+     "body_names": [
+      "CELL_B"
+     ],
+     "height": "cell_H",
+     "id": 2,
+     "name": "Cylinder2",
+     "operation": "new_body",
+     "param_names": [
+      "d3",
+      "d4"
+     ],
+     "radius": "cell_D / 2",
+     "requested_body_names": [
+      "CELL_B"
+     ],
+     "suppressed": false,
+     "type": "cylinder"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "bodies": [
+      "CELL_A",
+      "CELL_B"
+     ],
+     "body_names": [
+      "CELL_A (2)",
+      "CELL_A (3)",
+      "CELL_A (4)",
+      "CELL_A (5)",
+      "CELL_A (6)",
+      "CELL_A (7)",
+      "CELL_A (8)",
+      "CELL_A (9)",
+      "CELL_A (10)",
+      "CELL_A (11)",
+      "CELL_A (12)",
+      "CELL_A (13)",
+      "CELL_A (14)",
+      "CELL_A (15)",
+      "CELL_A (16)",
+      "CELL_A (17)",
+      "CELL_A (18)",
+      "CELL_A (19)",
+      "CELL_A (20)",
+      "CELL_A (21)",
+      "CELL_A (22)",
+      "CELL_A (23)",
+      "CELL_A (24)",
+      "CELL_A (25)",
+      "CELL_A (26)",
+      "CELL_A (27)",
+      "CELL_A (28)",
+      "CELL_A (29)",
+      "CELL_A (30)",
+      "CELL_A (31)",
+      "CELL_A (32)",
+      "CELL_A (33)",
+      "CELL_A (34)",
+      "CELL_A (35)",
+      "CELL_A (36)",
+      "CELL_A (37)",
+      "CELL_A (38)",
+      "CELL_A (39)",
+      "CELL_A (40)",
+      "CELL_A (41)",
+      "CELL_A (42)",
+      "CELL_A (43)",
+      "CELL_A (44)",
+      "CELL_A (45)",
+      "CELL_A (46)",
+      "CELL_A (47)",
+      "CELL_A (48)",
+      "CELL_A (49)",
+      "CELL_A (50)",
+      "CELL_A (51)",
+      "CELL_A (52)",
+      "CELL_A (53)",
+      "CELL_A (54)",
+      "CELL_A (55)",
+      "CELL_A (56)",
+      "CELL_A (57)",
+      "CELL_A (58)",
+      "CELL_A (59)",
+      "CELL_A (60)",
+      "CELL_A (61)",
+      "CELL_A (62)",
+      "CELL_A (63)",
+      "CELL_A (64)",
+      "CELL_A (65)",
+      "CELL_A (66)",
+      "CELL_A (67)",
+      "CELL_A (68)",
+      "CELL_A (69)",
+      "CELL_A (70)",
+      "CELL_A (71)",
+      "CELL_A (72)",
+      "CELL_A (73)",
+      "CELL_A (74)",
+      "CELL_A (75)",
+      "CELL_A (76)",
+      "CELL_A (77)",
+      "CELL_A (78)",
+      "CELL_A (79)",
+      "CELL_A (80)",
+      "CELL_A (81)",
+      "CELL_A (82)",
+      "CELL_A (83)",
+      "CELL_A (84)",
+      "CELL_A (85)",
+      "CELL_A (86)",
+      "CELL_A (87)",
+      "CELL_A (88)",
+      "CELL_A (89)",
+      "CELL_A (90)",
+      "CELL_A (91)",
+      "CELL_A (92)",
+      "CELL_B (2)",
+      "CELL_B (3)",
+      "CELL_B (4)",
+      "CELL_B (5)",
+      "CELL_B (6)",
+      "CELL_B (7)",
+      "CELL_B (8)",
+      "CELL_B (9)",
+      "CELL_B (10)",
+      "CELL_B (11)",
+      "CELL_B (12)",
+      "CELL_B (13)",
+      "CELL_B (14)",
+      "CELL_B (15)",
+      "CELL_B (16)",
+      "CELL_B (17)",
+      "CELL_B (18)",
+      "CELL_B (19)",
+      "CELL_B (20)",
+      "CELL_B (21)",
+      "CELL_B (22)",
+      "CELL_B (23)",
+      "CELL_B (24)",
+      "CELL_B (25)",
+      "CELL_B (26)",
+      "CELL_B (27)",
+      "CELL_B (28)",
+      "CELL_B (29)",
+      "CELL_B (30)",
+      "CELL_B (31)",
+      "CELL_B (32)",
+      "CELL_B (33)",
+      "CELL_B (34)",
+      "CELL_B (35)",
+      "CELL_B (36)",
+      "CELL_B (37)",
+      "CELL_B (38)",
+      "CELL_B (39)",
+      "CELL_B (40)",
+      "CELL_B (41)",
+      "CELL_B (42)",
+      "CELL_B (43)",
+      "CELL_B (44)",
+      "CELL_B (45)",
+      "CELL_B (46)",
+      "CELL_B (47)",
+      "CELL_B (48)",
+      "CELL_B (49)",
+      "CELL_B (50)",
+      "CELL_B (51)",
+      "CELL_B (52)",
+      "CELL_B (53)",
+      "CELL_B (54)",
+      "CELL_B (55)",
+      "CELL_B (56)",
+      "CELL_B (57)",
+      "CELL_B (58)",
+      "CELL_B (59)",
+      "CELL_B (60)",
+      "CELL_B (61)",
+      "CELL_B (62)",
+      "CELL_B (63)",
+      "CELL_B (64)",
+      "CELL_B (65)",
+      "CELL_B (66)",
+      "CELL_B (67)",
+      "CELL_B (68)",
+      "CELL_B (69)",
+      "CELL_B (70)",
+      "CELL_B (71)",
+      "CELL_B (72)",
+      "CELL_B (73)",
+      "CELL_B (74)",
+      "CELL_B (75)",
+      "CELL_B (76)",
+      "CELL_B (77)",
+      "CELL_B (78)",
+      "CELL_B (79)",
+      "CELL_B (80)",
+      "CELL_B (81)",
+      "CELL_B (82)",
+      "CELL_B (83)",
+      "CELL_B (84)",
+      "CELL_B (85)",
+      "CELL_B (86)",
+      "CELL_B (87)",
+      "CELL_B (88)",
+      "CELL_B (89)",
+      "CELL_B (90)",
+      "CELL_B (91)",
+      "CELL_B (92)"
+     ],
+     "features": [],
+     "id": 3,
+     "name": "CELL_ARRAY",
+     "param_names": [
+      "d5",
+      "d6",
+      "d7",
+      "d8"
+     ],
+     "pattern": {
+      "count1": "cells_per_row",
+      "count2": "N_series",
+      "dir1": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "dir2": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "spacing1": "cell_pitch",
+      "spacing2": "brick_pitch",
+      "type": "rectangular"
+     },
+     "suppressed": false,
+     "type": "pattern"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "body_names": [
+      "BASE_PLATE"
+     ],
+     "centred": true,
+     "corner": [
+      "x_mid",
+      "y_mid",
+      "-holder_t - busbar_t - base_t / 2"
+     ],
+     "height": "base_t",
+     "id": 4,
+     "length": "env_len + 2 * endplate_t",
+     "name": "BASE",
+     "operation": "new_body",
+     "param_names": [
+      "d9",
+      "d10",
+      "d11"
+     ],
+     "requested_body_names": [
+      "BASE_PLATE"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "hold_w + 2 * (hdr_clear + hdr_w) + 10"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "body_names": [
+      "HOLDER_BOTTOM"
+     ],
+     "centred": true,
+     "corner": [
+      "x_mid",
+      "y_mid",
+      "-holder_t / 2"
+     ],
+     "height": "holder_t",
+     "id": 5,
+     "length": "env_len",
+     "name": "HOLDER_B",
+     "operation": "new_body",
+     "param_names": [
+      "d12",
+      "d13",
+      "d14"
+     ],
+     "requested_body_names": [
+      "HOLDER_BOTTOM"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "env_w"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "body_names": [
+      "HOLDER_TOP"
+     ],
+     "centred": true,
+     "corner": [
+      "x_mid",
+      "y_mid",
+      "cell_H + holder_t / 2"
+     ],
+     "height": "holder_t",
+     "id": 6,
+     "length": "env_len",
+     "name": "HOLDER_T",
+     "operation": "new_body",
+     "param_names": [
+      "d15",
+      "d16",
+      "d17"
+     ],
+     "requested_body_names": [
+      "HOLDER_TOP"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "env_w"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "body_names": [
+      "BUSBAR_BOTTOM_0"
+     ],
+     "centred": true,
+     "corner": [
+      "row_spacing / 2",
+      "y_mid",
+      "-holder_t - busbar_t / 2"
+     ],
+     "height": "busbar_t",
+     "id": 7,
+     "length": "row_spacing + cell_D",
+     "name": "BUSBAR_B",
+     "operation": "new_body",
+     "param_names": [
+      "d18",
+      "d19",
+      "d20"
+     ],
+     "requested_body_names": [
+      "BUSBAR_BOTTOM_0"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "hold_w"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "body_names": [
+      "BUSBAR_TOP_0"
+     ],
+     "centred": true,
+     "corner": [
+      "row_spacing / 2",
+      "y_mid",
+      "cell_H + holder_t + busbar_t / 2"
+     ],
+     "height": "busbar_t",
+     "id": 8,
+     "length": "row_spacing + cell_D",
+     "name": "BUSBAR_T",
+     "operation": "new_body",
+     "param_names": [
+      "d21",
+      "d22",
+      "d23"
+     ],
+     "requested_body_names": [
+      "BUSBAR_TOP_0"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "hold_w"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "bodies": [
+      "BUSBAR_BOTTOM_0",
+      "BUSBAR_TOP_0"
+     ],
+     "body_names": [
+      "BUSBAR_BOTTOM_0 (2)",
+      "BUSBAR_BOTTOM_0 (3)",
+      "BUSBAR_BOTTOM_0 (4)",
+      "BUSBAR_TOP_0 (2)",
+      "BUSBAR_TOP_0 (3)",
+      "BUSBAR_TOP_0 (4)"
+     ],
+     "features": [],
+     "id": 9,
+     "name": "BUSBAR_ARRAY",
+     "param_names": [
+      "d24",
+      "d25"
+     ],
+     "pattern": {
+      "count1": "N_series",
+      "dir1": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "spacing1": "brick_pitch",
+      "type": "rectangular"
+     },
+     "suppressed": false,
+     "type": "pattern"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "base": [
+      0.0,
+      0.0,
+      "-holder_t - 1"
+     ],
+     "height": "holder_t + 2",
+     "id": 10,
+     "name": "HOLE_BOT_A",
+     "operation": "cut",
+     "param_names": [
+      "d26",
+      "d27"
+     ],
+     "participants": [
+      "HOLDER_BOTTOM"
+     ],
+     "radius": "(cell_D - 1) / 2",
+     "suppressed": false,
+     "type": "cylinder"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "base": [
+      "row_spacing",
+      "row_offset",
+      "-holder_t - 1"
+     ],
+     "height": "holder_t + 2",
+     "id": 11,
+     "name": "HOLE_BOT_B",
+     "operation": "cut",
+     "param_names": [
+      "d28",
+      "d29"
+     ],
+     "participants": [
+      "HOLDER_BOTTOM"
+     ],
+     "radius": "(cell_D - 1) / 2",
+     "suppressed": false,
+     "type": "cylinder"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "features": [
+      10,
+      11
+     ],
+     "id": 12,
+     "name": "HOLDER_BOTTOM_HOLES",
+     "param_names": [
+      "d30",
+      "d31",
+      "d32",
+      "d33"
+     ],
+     "pattern": {
+      "count1": "cells_per_row",
+      "count2": "N_series",
+      "dir1": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "dir2": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "spacing1": "cell_pitch",
+      "spacing2": "brick_pitch",
+      "type": "rectangular"
+     },
+     "suppressed": false,
+     "type": "pattern"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "base": [
+      0.0,
+      0.0,
+      "cell_H - 1"
+     ],
+     "height": "holder_t + 2",
+     "id": 13,
+     "name": "HOLE_TOP_A",
+     "operation": "cut",
+     "param_names": [
+      "d34",
+      "d35"
+     ],
+     "participants": [
+      "HOLDER_TOP"
+     ],
+     "radius": "(cell_D - 1) / 2",
+     "suppressed": false,
+     "type": "cylinder"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "base": [
+      "row_spacing",
+      "row_offset",
+      "cell_H - 1"
+     ],
+     "height": "holder_t + 2",
+     "id": 14,
+     "name": "HOLE_TOP_B",
+     "operation": "cut",
+     "param_names": [
+      "d36",
+      "d37"
+     ],
+     "participants": [
+      "HOLDER_TOP"
+     ],
+     "radius": "(cell_D - 1) / 2",
+     "suppressed": false,
+     "type": "cylinder"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "features": [
+      13,
+      14
+     ],
+     "id": 15,
+     "name": "HOLDER_TOP_HOLES",
+     "param_names": [
+      "d38",
+      "d39",
+      "d40",
+      "d41"
+     ],
+     "pattern": {
+      "count1": "cells_per_row",
+      "count2": "N_series",
+      "dir1": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "dir2": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "spacing1": "cell_pitch",
+      "spacing2": "brick_pitch",
+      "type": "rectangular"
+     },
+     "suppressed": false,
+     "type": "pattern"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "body_names": [
+      "COOLANT_RIBBON_0"
+     ],
+     "centred": true,
+     "corner": [
+      "x_rib",
+      "y_mid",
+      "cell_H / 2"
+     ],
+     "height": "ribbon_h",
+     "id": 16,
+     "length": "ribbon_t",
+     "name": "RIBBON",
+     "operation": "new_body",
+     "param_names": [
+      "d42",
+      "d43",
+      "d44"
+     ],
+     "requested_body_names": [
+      "COOLANT_RIBBON_0"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "ribbon_len"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "body_names": [
+      "PAD_A_0"
+     ],
+     "centred": true,
+     "corner": [
+      "x_rib - ribbon_t / 2 - pad_t / 2",
+      "y_mid",
+      "cell_H / 2"
+     ],
+     "height": "ribbon_h",
+     "id": 17,
+     "length": "pad_t",
+     "name": "PAD_A",
+     "operation": "new_body",
+     "param_names": [
+      "d45",
+      "d46",
+      "d47"
+     ],
+     "requested_body_names": [
+      "PAD_A_0"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "hold_w"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "body_names": [
+      "PAD_B_0"
+     ],
+     "centred": true,
+     "corner": [
+      "x_rib + ribbon_t / 2 + pad_t / 2",
+      "y_mid",
+      "cell_H / 2"
+     ],
+     "height": "ribbon_h",
+     "id": 18,
+     "length": "pad_t",
+     "name": "PAD_B",
+     "operation": "new_body",
+     "param_names": [
+      "d48",
+      "d49",
+      "d50"
+     ],
+     "requested_body_names": [
+      "PAD_B_0"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "hold_w"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "centred": true,
+     "corner": [
+      "x_rib",
+      "y_mid",
+      "cell_H / 2 - channel_h / 2 + port_h / 2"
+     ],
+     "height": "port_h",
+     "id": 19,
+     "length": "channel_w",
+     "name": "PORT_SLOT",
+     "operation": "cut",
+     "param_names": [
+      "d51",
+      "d52",
+      "d53"
+     ],
+     "participants": [
+      "COOLANT_RIBBON_0"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "ribbon_len + 5"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "features": [
+      19
+     ],
+     "id": 20,
+     "name": "RIBBON_PORTS",
+     "param_names": [
+      "d54",
+      "d55"
+     ],
+     "pattern": {
+      "count1": "n_ports",
+      "dir1": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "spacing1": "port_h + web_t",
+      "type": "rectangular"
+     },
+     "suppressed": false,
+     "type": "pattern"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "base": [
+      "row_spacing",
+      "row_offset",
+      0.0
+     ],
+     "height": "cell_H",
+     "id": 21,
+     "name": "IMPRINT_A",
+     "operation": "cut",
+     "param_names": [
+      "d56",
+      "d57"
+     ],
+     "participants": [
+      "PAD_A_0"
+     ],
+     "radius": "cell_D / 2",
+     "suppressed": false,
+     "type": "cylinder"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "features": [
+      21
+     ],
+     "id": 22,
+     "name": "IMPRINT_A_ROW",
+     "param_names": [
+      "d58",
+      "d59"
+     ],
+     "pattern": {
+      "count1": "cells_per_row",
+      "dir1": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "spacing1": "cell_pitch",
+      "type": "rectangular"
+     },
+     "suppressed": false,
+     "type": "pattern"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "base": [
+      "brick_pitch",
+      0.0,
+      0.0
+     ],
+     "height": "cell_H",
+     "id": 23,
+     "name": "IMPRINT_B",
+     "operation": "cut",
+     "param_names": [
+      "d60",
+      "d61"
+     ],
+     "participants": [
+      "PAD_B_0"
+     ],
+     "radius": "cell_D / 2",
+     "suppressed": false,
+     "type": "cylinder"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "features": [
+      23
+     ],
+     "id": 24,
+     "name": "IMPRINT_B_ROW",
+     "param_names": [
+      "d62",
+      "d63"
+     ],
+     "pattern": {
+      "count1": "cells_per_row",
+      "dir1": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "spacing1": "cell_pitch",
+      "type": "rectangular"
+     },
+     "suppressed": false,
+     "type": "pattern"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "bodies": [
+      "COOLANT_RIBBON_0",
+      "PAD_A_0",
+      "PAD_B_0"
+     ],
+     "body_names": [
+      "COOLANT_RIBBON_0 (2)",
+      "COOLANT_RIBBON_0 (3)",
+      "PAD_A_0 (2)",
+      "PAD_A_0 (3)",
+      "PAD_B_0 (2)",
+      "PAD_B_0 (3)"
+     ],
+     "features": [],
+     "id": 25,
+     "name": "RIBBON_PAD_ARRAY",
+     "param_names": [
+      "d64",
+      "d65"
+     ],
+     "pattern": {
+      "count1": "N_series - 1",
+      "dir1": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "spacing1": "brick_pitch",
+      "type": "rectangular"
+     },
+     "suppressed": false,
+     "type": "pattern"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "body_names": [
+      "HEADER_IN_OUTER"
+     ],
+     "centred": true,
+     "corner": [
+      "x_mid",
+      "y_hdr_in",
+      "cell_H / 2"
+     ],
+     "height": "hdr_h",
+     "id": 26,
+     "length": "env_len",
+     "name": "HDR_IN",
+     "operation": "new_body",
+     "param_names": [
+      "d66",
+      "d67",
+      "d68"
+     ],
+     "requested_body_names": [
+      "HEADER_IN_OUTER"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "hdr_w"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "centred": true,
+     "corner": [
+      "x_mid",
+      "y_hdr_in",
+      "cell_H / 2"
+     ],
+     "height": "hdr_h - 2 * hdr_wall",
+     "id": 27,
+     "length": "env_len",
+     "name": "HDR_IN_HOLLOW",
+     "operation": "cut",
+     "param_names": [
+      "d69",
+      "d70",
+      "d71"
+     ],
+     "participants": [
+      "HEADER_IN_OUTER"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "hdr_w - 2 * hdr_wall"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "body_names": [
+      "HEADER_OUT_OUTER"
+     ],
+     "centred": true,
+     "corner": [
+      "x_mid",
+      "y_hdr_out",
+      "cell_H / 2"
+     ],
+     "height": "hdr_h",
+     "id": 28,
+     "length": "env_len",
+     "name": "HDR_OUT",
+     "operation": "new_body",
+     "param_names": [
+      "d72",
+      "d73",
+      "d74"
+     ],
+     "requested_body_names": [
+      "HEADER_OUT_OUTER"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "hdr_w"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "centred": true,
+     "corner": [
+      "x_mid",
+      "y_hdr_out",
+      "cell_H / 2"
+     ],
+     "height": "hdr_h - 2 * hdr_wall",
+     "id": 29,
+     "length": "env_len",
+     "name": "HDR_OUT_HOLLOW",
+     "operation": "cut",
+     "param_names": [
+      "d75",
+      "d76",
+      "d77"
+     ],
+     "participants": [
+      "HEADER_OUT_OUTER"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "hdr_w - 2 * hdr_wall"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "centred": true,
+     "corner": [
+      "x_rib",
+      "y_mid",
+      "cell_H / 2 - channel_h / 2 + port_h / 2"
+     ],
+     "height": "port_h",
+     "id": 30,
+     "length": "channel_w",
+     "name": "HDR_SLOT",
+     "operation": "cut",
+     "param_names": [
+      "d78",
+      "d79",
+      "d80"
+     ],
+     "participants": [
+      "HEADER_IN_OUTER",
+      "HEADER_OUT_OUTER"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "ribbon_len + 5"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "features": [
+      30
+     ],
+     "id": 31,
+     "name": "HDR_SLOTS",
+     "param_names": [
+      "d81",
+      "d82",
+      "d83",
+      "d84"
+     ],
+     "pattern": {
+      "count1": "n_ports",
+      "count2": "N_series - 1",
+      "dir1": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "dir2": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "spacing1": "port_h + web_t",
+      "spacing2": "brick_pitch",
+      "type": "rectangular"
+     },
+     "suppressed": false,
+     "type": "pattern"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "axis": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "base": [
+      "-cell_D / 2 - edge_gap + port_inset",
+      "y_hdr_in - hdr_w / 2",
+      "cell_H / 2"
+     ],
+     "body_names": [
+      "PORT_IN"
+     ],
+     "height": "port_len",
+     "id": 32,
+     "name": "PORT_IN_TUBE",
+     "operation": "new_body",
+     "param_names": [
+      "d85",
+      "d86"
+     ],
+     "radius": "port_od / 2",
+     "requested_body_names": [
+      "PORT_IN"
+     ],
+     "suppressed": false,
+     "type": "cylinder"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "axis": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "base": [
+      "-cell_D / 2 - edge_gap + port_inset",
+      "y_hdr_in - hdr_w / 2 + hdr_wall + 0.5",
+      "cell_H / 2"
+     ],
+     "height": "port_len + hdr_wall + 1",
+     "id": 33,
+     "name": "PORT_IN_BORE",
+     "operation": "cut",
+     "param_names": [
+      "d87",
+      "d88"
+     ],
+     "participants": [
+      "PORT_IN",
+      "HEADER_IN_OUTER"
+     ],
+     "radius": "port_id / 2",
+     "suppressed": false,
+     "type": "cylinder"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "axis": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "base": [
+      "hold_len - cell_D / 2 + edge_gap - port_inset",
+      "y_hdr_out + hdr_w / 2",
+      "cell_H / 2"
+     ],
+     "body_names": [
+      "PORT_OUT"
+     ],
+     "height": "port_len",
+     "id": 34,
+     "name": "PORT_OUT_TUBE",
+     "operation": "new_body",
+     "param_names": [
+      "d89",
+      "d90"
+     ],
+     "radius": "port_od / 2",
+     "requested_body_names": [
+      "PORT_OUT"
+     ],
+     "suppressed": false,
+     "type": "cylinder"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "axis": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "base": [
+      "hold_len - cell_D / 2 + edge_gap - port_inset",
+      "y_hdr_out + hdr_w / 2 - hdr_wall - 0.5",
+      "cell_H / 2"
+     ],
+     "height": "port_len + hdr_wall + 1",
+     "id": 35,
+     "name": "PORT_OUT_BORE",
+     "operation": "cut",
+     "param_names": [
+      "d91",
+      "d92"
+     ],
+     "participants": [
+      "PORT_OUT",
+      "HEADER_OUT_OUTER"
+     ],
+     "radius": "port_id / 2",
+     "suppressed": false,
+     "type": "cylinder"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "body_names": [
+      "POTTING"
+     ],
+     "centred": true,
+     "corner": [
+      "x_mid",
+      "y_mid",
+      "cell_H / 2"
+     ],
+     "height": "cell_H",
+     "id": 36,
+     "length": "env_len",
+     "name": "POTTING_BLOCK",
+     "operation": "new_body",
+     "param_names": [
+      "d93",
+      "d94",
+      "d95"
+     ],
+     "requested_body_names": [
+      "POTTING"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "env_w"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "id": 37,
+     "keep_tools": true,
+     "name": "POTTING_CUT",
+     "operation": "cut",
+     "suppressed": false,
+     "target": "POTTING",
+     "tools": [
+      "CELL_A",
+      "CELL_B",
+      "CELL_A (2)",
+      "CELL_A (3)",
+      "CELL_A (4)",
+      "CELL_A (5)",
+      "CELL_A (6)",
+      "CELL_A (7)",
+      "CELL_A (8)",
+      "CELL_A (9)",
+      "CELL_A (10)",
+      "CELL_A (11)",
+      "CELL_A (12)",
+      "CELL_A (13)",
+      "CELL_A (14)",
+      "CELL_A (15)",
+      "CELL_A (16)",
+      "CELL_A (17)",
+      "CELL_A (18)",
+      "CELL_A (19)",
+      "CELL_A (20)",
+      "CELL_A (21)",
+      "CELL_A (22)",
+      "CELL_A (23)",
+      "CELL_A (24)",
+      "CELL_A (25)",
+      "CELL_A (26)",
+      "CELL_A (27)",
+      "CELL_A (28)",
+      "CELL_A (29)",
+      "CELL_A (30)",
+      "CELL_A (31)",
+      "CELL_A (32)",
+      "CELL_A (33)",
+      "CELL_A (34)",
+      "CELL_A (35)",
+      "CELL_A (36)",
+      "CELL_A (37)",
+      "CELL_A (38)",
+      "CELL_A (39)",
+      "CELL_A (40)",
+      "CELL_A (41)",
+      "CELL_A (42)",
+      "CELL_A (43)",
+      "CELL_A (44)",
+      "CELL_A (45)",
+      "CELL_A (46)",
+      "CELL_A (47)",
+      "CELL_A (48)",
+      "CELL_A (49)",
+      "CELL_A (50)",
+      "CELL_A (51)",
+      "CELL_A (52)",
+      "CELL_A (53)",
+      "CELL_A (54)",
+      "CELL_A (55)",
+      "CELL_A (56)",
+      "CELL_A (57)",
+      "CELL_A (58)",
+      "CELL_A (59)",
+      "CELL_A (60)",
+      "CELL_A (61)",
+      "CELL_A (62)",
+      "CELL_A (63)",
+      "CELL_A (64)",
+      "CELL_A (65)",
+      "CELL_A (66)",
+      "CELL_A (67)",
+      "CELL_A (68)",
+      "CELL_A (69)",
+      "CELL_A (70)",
+      "CELL_A (71)",
+      "CELL_A (72)",
+      "CELL_A (73)",
+      "CELL_A (74)",
+      "CELL_A (75)",
+      "CELL_A (76)",
+      "CELL_A (77)",
+      "CELL_A (78)",
+      "CELL_A (79)",
+      "CELL_A (80)",
+      "CELL_A (81)",
+      "CELL_A (82)",
+      "CELL_A (83)",
+      "CELL_A (84)",
+      "CELL_A (85)",
+      "CELL_A (86)",
+      "CELL_A (87)",
+      "CELL_A (88)",
+      "CELL_A (89)",
+      "CELL_A (90)",
+      "CELL_A (91)",
+      "CELL_A (92)",
+      "CELL_B (2)",
+      "CELL_B (3)",
+      "CELL_B (4)",
+      "CELL_B (5)",
+      "CELL_B (6)",
+      "CELL_B (7)",
+      "CELL_B (8)",
+      "CELL_B (9)",
+      "CELL_B (10)",
+      "CELL_B (11)",
+      "CELL_B (12)",
+      "CELL_B (13)",
+      "CELL_B (14)",
+      "CELL_B (15)",
+      "CELL_B (16)",
+      "CELL_B (17)",
+      "CELL_B (18)",
+      "CELL_B (19)",
+      "CELL_B (20)",
+      "CELL_B (21)",
+      "CELL_B (22)",
+      "CELL_B (23)",
+      "CELL_B (24)",
+      "CELL_B (25)",
+      "CELL_B (26)",
+      "CELL_B (27)",
+      "CELL_B (28)",
+      "CELL_B (29)",
+      "CELL_B (30)",
+      "CELL_B (31)",
+      "CELL_B (32)",
+      "CELL_B (33)",
+      "CELL_B (34)",
+      "CELL_B (35)",
+      "CELL_B (36)",
+      "CELL_B (37)",
+      "CELL_B (38)",
+      "CELL_B (39)",
+      "CELL_B (40)",
+      "CELL_B (41)",
+      "CELL_B (42)",
+      "CELL_B (43)",
+      "CELL_B (44)",
+      "CELL_B (45)",
+      "CELL_B (46)",
+      "CELL_B (47)",
+      "CELL_B (48)",
+      "CELL_B (49)",
+      "CELL_B (50)",
+      "CELL_B (51)",
+      "CELL_B (52)",
+      "CELL_B (53)",
+      "CELL_B (54)",
+      "CELL_B (55)",
+      "CELL_B (56)",
+      "CELL_B (57)",
+      "CELL_B (58)",
+      "CELL_B (59)",
+      "CELL_B (60)",
+      "CELL_B (61)",
+      "CELL_B (62)",
+      "CELL_B (63)",
+      "CELL_B (64)",
+      "CELL_B (65)",
+      "CELL_B (66)",
+      "CELL_B (67)",
+      "CELL_B (68)",
+      "CELL_B (69)",
+      "CELL_B (70)",
+      "CELL_B (71)",
+      "CELL_B (72)",
+      "CELL_B (73)",
+      "CELL_B (74)",
+      "CELL_B (75)",
+      "CELL_B (76)",
+      "CELL_B (77)",
+      "CELL_B (78)",
+      "CELL_B (79)",
+      "CELL_B (80)",
+      "CELL_B (81)",
+      "CELL_B (82)",
+      "CELL_B (83)",
+      "CELL_B (84)",
+      "CELL_B (85)",
+      "CELL_B (86)",
+      "CELL_B (87)",
+      "CELL_B (88)",
+      "CELL_B (89)",
+      "CELL_B (90)",
+      "CELL_B (91)",
+      "CELL_B (92)",
+      "PAD_A_0",
+      "PAD_A_0 (2)",
+      "PAD_A_0 (3)",
+      "PAD_B_0",
+      "PAD_B_0 (2)",
+      "PAD_B_0 (3)"
+     ],
+     "type": "combine"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "centred": true,
+     "corner": [
+      "x_rib",
+      "y_mid",
+      "cell_H / 2"
+     ],
+     "height": "ribbon_h",
+     "id": 38,
+     "length": "ribbon_t",
+     "name": "POTTING_RIBBON_GAP",
+     "operation": "cut",
+     "param_names": [
+      "d96",
+      "d97",
+      "d98"
+     ],
+     "participants": [
+      "POTTING"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "ribbon_len"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "features": [
+      38
+     ],
+     "id": 39,
+     "name": "POTTING_RIBBON_GAPS",
+     "param_names": [
+      "d99",
+      "d100"
+     ],
+     "pattern": {
+      "count1": "N_series - 1",
+      "dir1": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "spacing1": "brick_pitch",
+      "type": "rectangular"
+     },
+     "suppressed": false,
+     "type": "pattern"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "body_names": [
+      "END_PLATE_A"
+     ],
+     "centred": true,
+     "corner": [
+      "-cell_D / 2 - edge_gap - endplate_t / 2",
+      "y_mid",
+      "-holder_t - busbar_t - base_t + (cell_H + 2 * (holder_t + busbar_t) + base_t) / 2"
+     ],
+     "height": "cell_H + 2 * (holder_t + busbar_t) + base_t",
+     "id": 40,
+     "length": "endplate_t",
+     "name": "END_A",
+     "operation": "new_body",
+     "param_names": [
+      "d101",
+      "d102",
+      "d103"
+     ],
+     "requested_body_names": [
+      "END_PLATE_A"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "hold_w + 2 * (hdr_clear + hdr_w) + 10"
+    }
+   }
+  },
+  {
+   "command": "timeline.add",
+   "params": {
+    "feature": {
+     "body_names": [
+      "END_PLATE_B"
+     ],
+     "centred": true,
+     "corner": [
+      "hold_len - cell_D / 2 + edge_gap + endplate_t / 2",
+      "y_mid",
+      "-holder_t - busbar_t - base_t + (cell_H + 2 * (holder_t + busbar_t) + base_t) / 2"
+     ],
+     "height": "cell_H + 2 * (holder_t + busbar_t) + base_t",
+     "id": 41,
+     "length": "endplate_t",
+     "name": "END_B",
+     "operation": "new_body",
+     "param_names": [
+      "d104",
+      "d105",
+      "d106"
+     ],
+     "requested_body_names": [
+      "END_PLATE_B"
+     ],
+     "suppressed": false,
+     "type": "box",
+     "width": "hold_w + 2 * (hdr_clear + hdr_w) + 10"
+    }
+   }
+  }
+ ]
+}

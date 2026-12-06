@@ -1,0 +1,9 @@
+param,label,base_value,low_factor,high_factor,T_low,T_high,swing_K,note
+cell.R_dc_mOhm,Cell DC resistance R_dc,20.0,0.5,1.5,40.32141164819208,70.96423494457625,30.642823296384165,ASSUMED 20 mOhm
+cell.k_radial,"Jelly-roll k, through layers",0.5,0.5,1.5,67.56469164875332,51.33802613974181,16.226665509011518,literature 0.2-1.0
+model.h_factor,Convection coefficient h,1.0,0.5,1.5,61.75689163881112,53.52653334710474,8.23035829170638,correlation
+coolant.flow_Lpm,Coolant flow,4.0,0.5,1.5,59.35354953868362,54.38713161665961,4.966417922024014,operating choice
+cell.k_axial,"Jelly-roll k, along layers",30.0,0.5,1.5,57.293167197292874,54.7720103642952,2.5211568329976757,literature 20-40
+pad.compression,Pad compression,0.45,0.6666666666666666,1.3333333333333333,56.96888955567202,54.66624843085087,2.3026411248211502,physical range 30-60 %
+pad.k,Gap-pad conductivity,8.0,0.5,1.5,57.27032971974561,55.100069988213995,2.1702597315316154,datasheet class
+interstitial.potting_k,Potting conductivity,0.7,0.5,1.5,57.52417966688358,55.63698383792095,1.887195828962632,product class

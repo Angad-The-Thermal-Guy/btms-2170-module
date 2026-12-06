@@ -1,0 +1,95 @@
+# =====================================================================
+#  BTMS 2170 module (4S46P) - GEOMETRY V2 (released design)
+#  Same as params/module.yaml except the keys marked  V2:
+#  S1 potting, S2 8 W/m-K pad at 45 % compression (modelled as a real imprint),
+#  S3 multiport ribbon (10 ports, 9 webs), plus Z-flow ports and a 1 mm edge gap.
+#  Geometry values mirror the SolidCraft parameter table in
+#  cad/BTMS_module_S4P46.sc. Both cad/build_model.py and the
+#  analysis package read this file, so CAD and sizing never drift apart.
+#  Units: mm for geometry, SI for everything else unless stated.
+# =====================================================================
+
+geometry:
+  cell_D: 21.0            # mm, 2170 cell diameter
+  cell_H: 70.0            # mm, 2170 cell height
+  cell_gap: 1.0           # mm, surface-to-surface gap between neighbouring cells
+  cells_per_row: 23       # cells in one row along y
+  rows_per_brick: 2       # two staggered rows form one 46P brick
+  N_series: 4             # bricks in series
+  brick_pitch: 42.6025588833  # mm  V2: row_spacing + D + 2*pad_t + ribbon_t - 2*pad_imprint (pads compressed 45 %)
+  ribbon_t: 2.0           # mm, coolant ribbon thickness (x)
+  ribbon_wall: 0.4        # mm, ribbon wall thickness
+  ribbon_h: 56.0          # mm, ribbon height (z), centred on cell mid-height
+  ribbon_len: 518.0       # mm, ribbon length along flow (y)
+  channel_w: 1.2          # mm, internal slot width  (= ribbon_t - 2*ribbon_wall)
+  channel_h: 55.2         # mm, internal slot height (= ribbon_h - 2*ribbon_wall)
+  pad_t: 0.5              # mm, thermal pad thickness on each ribbon face (free thickness)
+  pad_imprint: 0.225      # mm  V2: cell indents each pad by 45 % of pad_t (modelled as a boolean imprint)
+  n_ports: 10             # V2: multiport ribbon, 10 ports
+  web_t: 0.4              # mm  V2: internal web thickness
+  port_h: 5.16            # mm  V2: (channel_h - (n_ports-1)*web_t)/n_ports, unsupported wall span (<= 5.7 mm)
+  potting: true           # V2: gaps between cells potted (one POTTING body)
+  edge_gap: 1.0           # mm  V2: clearance outer cells -> holders/end plates/potting edge (removes tangent contacts)
+  port_od: 10.0           # mm  V2: inlet/outlet tube outer diameter      ASSUMPTION
+  port_id: 8.0            # mm  V2: bore                                   ASSUMPTION
+  port_len: 15.0          # mm  V2: tube stub length                        ASSUMPTION
+  port_inset: 15.0        # mm  V2: port axis from the header end           ASSUMPTION
+  holder_t: 2.0           # mm, top/bottom cell holder thickness
+  holder_hole_D: 20.0     # mm, holder hole diameter (cell_D - 1)
+  busbar_t: 1.0           # mm
+  base_t: 3.0             # mm
+  endplate_t: 4.0         # mm
+  hdr_w: 14.0             # mm, header outer width (y)
+  hdr_wall: 1.5           # mm
+  hdr_h: 62.0             # mm, header outer height (z)
+  hdr_len: 169.8602388833 # mm  V2: header length = cell array + 2*edge_gap (shorter brick pitch, 1 mm edge gap)
+
+cell:                      # Panasonic-type 2170 NCA cell (Model 3 class)
+  V_nom: 3.6               # V
+  Q_Ah: 5.0                # Ah     (teardown-reported ~5 Ah per cell)
+  mass_g: 68.0             # g      ASSUMPTION - replace with datasheet
+  R_dc_mOhm: 20.0          # mOhm   ASSUMPTION - DC internal resistance at 25 C, ~50 % SOC
+  dUdT_mV_K: 0.0           # mV/K   entropic coefficient; 0 => irreversible heat only (conservative choice discussed in README)
+  k_radial: 0.5            # W/m-K  jelly-roll radial conductivity (literature range 0.2-1.0)
+  k_axial: 30.0            # W/m-K  jelly-roll axial conductivity
+  cp: 1050.0               # J/kg-K
+  can_t_mm: 0.25           # mm     can wall thickness                    ASSUMPTION
+  can_k: 50.0              # W/m-K  nickel-plated steel can               ASSUMPTION
+
+pad:
+  k: 8.0                   # W/m-K  V2: high-performance gap pad        ASSUMPTION (datasheet class 6-8 W/m-K)
+  compression: 0.45        # V2: fraction of pad_t compressed at the line of contact
+
+ribbon_material:           # AA3003 brazing-grade aluminium
+  k: 160.0                 # W/m-K
+  E_GPa: 69.0
+  nu: 0.33
+  yield_MPa_H14: 145.0
+  yield_MPa_O: 40.0        # after brazing the alloy anneals towards O temper
+
+interstitial:              # what fills the 1 mm gaps between cells
+  air_k: 0.026             # W/m-K  (as modelled: nothing in the gaps)
+  potting_k: 0.7           # W/m-K  (filled epoxy / polyurethane potting, Tesla-style)
+  potting_rho: 1600.0      # kg/m3  V2: filled polyurethane potting       ASSUMPTION
+  filler: potting          # V2: what fills the gaps
+
+holder:
+  k: 0.2                   # W/m-K  polycarbonate
+
+coolant:
+  fluid: "INCOMP::MEG-50%" # CoolProp id, 50/50 ethylene glycol - water
+  T_in_C: 25.0
+  p_abs_Pa: 200000.0
+  flow_Lpm: 4.0            # baseline total module flow
+  pump_eff: 0.5            # wire-to-water efficiency for pump-power estimate
+  design_pressure_bar: 2.0 # gauge, for the ribbon wall check
+
+cases:                     # constant-current operating points
+  - {name: "1C",  C_rate: 1.0}
+  - {name: "2C",  C_rate: 2.0}
+  - {name: "3C",  C_rate: 3.0}
+
+sweeps:
+  flow_Lpm: [1, 2, 3, 4, 5, 6, 8]
+  C_rate: [0.5, 1.0, 1.5, 2.0, 2.5, 3.0]
+  pad_k: [1.0, 2.0, 3.0, 5.0, 8.0]

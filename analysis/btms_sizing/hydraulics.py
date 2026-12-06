@@ -78,14 +78,18 @@ class ChannelResult:
 
 
 def channel(p: dict, flow_Lpm: float | None = None, share: float | None = None) -> ChannelResult:
-    """One ribbon slot. `share` = fraction of total flow in this ribbon (default 1/n_ribbons)."""
+    """One ribbon. `share` = fraction of total flow in this ribbon (default 1/n_ribbons).
+    V1 has one 1.2 x 55.2 mm slot; V2 has n_ports ports of 1.2 x port_h in parallel, each carrying
+    an equal share of the ribbon flow (identical ports in parallel). Results are per port, except
+    Q_ch_m3s and m_dot_ch, which are per ribbon (used for the coolant energy balance)."""
     G = geom(p)
     f = coolant(p)
     Qt = p["coolant"]["flow_Lpm"] if flow_Lpm is None else flow_Lpm
     share = 1.0 / G.n_ribbons if share is None else share
-    q = Qt * LPM * share
-    A, _, Dh = rect_duct(G.ch_w, G.ch_h)
-    alpha = G.ch_w / G.ch_h
+    q_rib = Qt * LPM * share
+    q = q_rib / G.n_ports
+    A, _, Dh = rect_duct(G.ch_w, G.port_h)
+    alpha = G.ch_w / G.port_h
     v = q / A
     Re = f.rho * v * Dh / f.mu
     Pr = f.Pr
@@ -93,14 +97,17 @@ def channel(p: dict, flow_Lpm: float | None = None, share: float | None = None) 
     dp_f = 2 * C * f.mu * G.L * v / Dh**2                 # = 4 f_F (L/Dh) rho v^2/2
     dp_dev = 0.674 * f.rho * v**2 / 2                      # apparent-friction increment, entry region
     dp_minor = (0.5 + 1.0) * f.rho * v**2 / 2              # header->slot contraction + slot->header expansion
-    Dh_pp = 2 * G.ch_w                                     # parallel-plate Dh for the entry correlation
+    # V1: wide slot -> parallel-plate Dh for the entry correlation; V2: the port's own Dh
+    Dh_pp = 2 * G.ch_w if G.n_ports == 1 else Dh
     x_star = G.L / (Dh_pp * (f.rho * v * Dh_pp / f.mu) * Pr)
     Nu_fd = nu_H1(alpha)
     Nu_dev = nu_developing_plates(x_star, Pr)
     return ChannelResult(
-        Q_total_Lpm=Qt, Q_ch_m3s=q, m_dot_ch=f.rho * q, A=A, Dh=Dh, alpha=alpha, v=v, Re=Re, Pr=Pr,
+        Q_total_Lpm=Qt, Q_ch_m3s=q_rib, m_dot_ch=f.rho * q_rib, A=A, Dh=Dh, alpha=alpha, v=v, Re=Re, Pr=Pr,
         L_hydro=0.05 * Re * Dh, L_therm=0.05 * Re * Pr * Dh, x_star=x_star, Gz=1 / x_star,
-        fRe=C, Nu_fd=Nu_fd, Nu_dev=Nu_dev, h_fd=Nu_fd * f.k / Dh, h_dev=Nu_dev * f.k / Dh_pp,
+        fRe=C, Nu_fd=Nu_fd, Nu_dev=Nu_dev, h_fd=Nu_fd * f.k / Dh,
+        # entry-region enhancement applied as a ratio to the duct value (the Stephan correlation is for plates)
+        h_dev=Nu_fd * f.k / Dh * max(Nu_dev / 7.541, 1.0) if G.n_ports > 1 else Nu_dev * f.k / Dh_pp,
         dp_friction=dp_f, dp_developing=dp_dev, dp_minor=dp_minor, dp_channel=dp_f + dp_dev + dp_minor,
     )
 

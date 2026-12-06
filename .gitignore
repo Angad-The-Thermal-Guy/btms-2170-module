@@ -1,9 +1,30 @@
+# Python
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-build_frames/
-cfd/results/*.h5
-cfd/results/*.cas*
-cfd/results/*.dat*
 .venv/
 .pytest_cache/
+# render scratch
+build_frames/
+# Ansys Fluent / Meshing outputs (large; keep them out of git)
+*.cas
+*.cas.h5
+*.cas.gz
+*.dat
+*.dat.h5
+*.dat.gz
+*.msh
+*.msh.h5
+*.msh.gz
+*.trn
+*.bat
+cleanup-fluent-*
+*.cxa
+*.dsp
+*.scdoc~
+fluent*.log
+cfd/results/**/*.h5
+
+# SolidCraft backups and lock files
+*.bak
+.~*.lock

@@ -28,6 +28,14 @@ class Geom:
     hdr_in_h: float     # m, header hollow height
     hdr_len: float
     brick_pitch: float
+    n_ports: int        # coolant ports per ribbon (V1: 1 slot, V2: 10)
+    port_h: float       # m, height of one port (V1: = ch_h)
+    web_t: float        # m, web thickness between ports (V2)
+    h_wet: float        # m, wetted height per ribbon side used for convection (slot wall + web faces)
+
+    @property
+    def port_alpha(self) -> float:
+        return self.ch_w / self.port_h
 
 
 def geom(p: dict) -> Geom:
@@ -43,6 +51,13 @@ def geom(p: dict) -> Geom:
         pad_t=g["pad_t"] * MM, n_ribbons=g["N_series"] - 1,
         hdr_in_w=(g["hdr_w"] - 2 * g["hdr_wall"]) * MM, hdr_in_h=(g["hdr_h"] - 2 * g["hdr_wall"]) * MM,
         hdr_len=g["hdr_len"] * MM, brick_pitch=g["brick_pitch"] * MM,
+        n_ports=g.get("n_ports", 1),
+        port_h=(g["port_h"] if g.get("n_ports", 1) > 1 else g["channel_h"]) * MM,
+        web_t=g.get("web_t", 0.0) * MM,
+        # per ribbon side: the wall height in contact with coolant plus one face of each web
+        # (V1: 55.2 mm; V2: 10 x 5.16 + 9 x 1.2 = 62.4 mm)
+        h_wet=(g.get("n_ports", 1) * (g["port_h"] if g.get("n_ports", 1) > 1 else g["channel_h"])
+               + (g.get("n_ports", 1) - 1) * g["channel_w"]) * MM,
     )
 
 

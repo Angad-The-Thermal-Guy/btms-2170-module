@@ -3,69 +3,86 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>4S46P 2170 cold-ribbon module | interactive 3D</title>
+<title>4S46P 2170 cold-ribbon module | interactive 3D (V1 and V2)</title>
 <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 <style>
   :root { --ink:#191919; --ink2:#666; --line:#e2e4e8; --bg:#f6f7f9; --accent:#257de0; }
   * { box-sizing: border-box; }
   body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); }
-  header { padding:24px 32px 8px; max-width:1200px; margin:auto; }
+  header { padding:24px 32px 8px; max-width:1240px; margin:auto; }
   h1 { font-size:22px; margin:0 0 4px; }
   header p { margin:0; color:var(--ink2); font-size:14px; }
-  main { max-width:1200px; margin:auto; padding:16px 32px 40px; display:grid; grid-template-columns: 1fr 300px; gap:20px; }
-  model-viewer { width:100%; height:620px; background: linear-gradient(#ffffff, #eef0f3); border:1px solid var(--line); border-radius:10px; }
+  main { max-width:1240px; margin:auto; padding:16px 32px 40px; display:grid; grid-template-columns: 1fr 320px; gap:20px; }
+  model-viewer { width:100%; height:640px; background: linear-gradient(#ffffff, #eef0f3); border:1px solid var(--line); border-radius:10px; }
   aside { background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px; font-size:14px; }
-  aside h2 { font-size:15px; margin:0 0 10px; }
-  .toggle { display:flex; gap:8px; margin-bottom:16px; }
+  aside h2 { font-size:15px; margin:14px 0 8px; }
+  .toggle { display:flex; gap:8px; margin-bottom:10px; }
   .toggle button { flex:1; padding:8px 10px; border:1px solid var(--line); background:#fff; border-radius:6px; cursor:pointer; font-size:13px; }
   .toggle button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
-  table { width:100%; border-collapse:collapse; }
-  td { padding:5px 0; border-bottom:1px solid var(--line); vertical-align:top; }
-  td:first-child { color:var(--ink2); width:46%; }
-  .legend { margin-top:16px; display:grid; grid-template-columns: 14px 1fr; gap:6px 8px; align-items:center; font-size:13px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { padding:5px 4px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  th { color:var(--ink2); font-weight:600; }
+  .legend { margin-top:12px; display:grid; grid-template-columns: 14px 1fr; gap:6px 8px; align-items:center; font-size:13px; }
   .sw { width:14px; height:14px; border-radius:3px; }
+  .hot { background:#fff; border:1px solid var(--ink); border-radius:12px; padding:3px 8px; font-size:12px; cursor:default; }
+  .hot[hidden] { display:none; }
   a { color:var(--accent); }
-  @media (max-width: 900px) { main { grid-template-columns: 1fr; } model-viewer { height:460px; } }
+  @media (max-width: 960px) { main { grid-template-columns: 1fr; } model-viewer { height:460px; } }
 </style>
 </head>
 <body>
 <header>
   <h1>Liquid-cooled 2170 battery module (4S46P), cold-ribbon BTMS</h1>
-  <p>Drag to rotate, scroll to zoom, right-drag to pan. Model rebuilt from <code>params/module.yaml</code>; units in metres.</p>
+  <p>Drag to rotate, scroll to zoom, right-drag to pan. Both versions are rebuilt from the parameter files and verified body by body
+     against SolidCraft. <a href="https://github.com/Angad-The-Thermal-Guy/btms-2170-module">Repository</a></p>
 </header>
 <main>
-  <model-viewer id="mv" src="model.glb" alt="4S46P battery module" camera-controls auto-rotate
-                rotation-per-second="18deg" shadow-intensity="0.6" exposure="1.05"
-                camera-orbit="-35deg 62deg auto" interaction-prompt="none"></model-viewer>
+  <model-viewer id="mv" src="model_v2.glb" alt="4S46P battery module, Geometry V2" camera-controls
+                shadow-intensity="0.6" exposure="1.05" camera-orbit="-35deg 62deg auto" interaction-prompt="none">
+    <button class="hot" slot="hotspot-port" data-position="0.0035 0.035 0.0405" data-normal="0 0 1" data-v="v2">Inlet port (V2)</button>
+    <button class="hot" slot="hotspot-ribbon" data-position="0.0734 0.064 -0.2475" data-normal="0 1 0" data-v="v1 v2">Coolant ribbon</button>
+    <button class="hot" slot="hotspot-outer" data-position="0 0.071 -0.2475" data-normal="0 1 0" data-v="v1">Outer row: no ribbon</button>
+  </model-viewer>
   <aside>
-    <div class="toggle">
-      <button id="b-asm" class="on">Assembled</button>
-      <button id="b-exp">Exploded</button>
-    </div>
-    <h2>Key numbers</h2>
+    <div class="toggle"><button id="b-v1">Geometry V1</button><button id="b-v2" class="on">Geometry V2</button></div>
+    <div class="toggle"><button id="b-asm" class="on">Assembled</button><button id="b-exp">Exploded</button></div>
+    <h2>Key numbers (4 L/min, 25 C inlet)</h2>
     <table>
-      <tr><td>Cells</td><td>184 x 2170, 4S46P</td></tr>
-      <tr><td>Nominal</td><td>14.4 V, 230 Ah, 3.31 kWh</td></tr>
-      <tr><td>Coolant</td><td>50/50 glycol, 4 L/min, Re = 265</td></tr>
-      <tr><td>Pressure drop</td><td>4.8 kPa, pump 0.64 W</td></tr>
-      <tr><td>Max cell, 2C</td><td>35.0 C potted<br>86.7 C air gaps</td></tr>
-      <tr><td>R cell-to-coolant</td><td>1.57 K/W per cell</td></tr>
+      <tr><th></th><th>V1</th><th>V2</th></tr>
+      <tr><td>R cell to coolant</td><td>1.57 K/W</td><td>1.05 K/W</td></tr>
+      <tr><td>Hottest can, 2C</td><td>86.7 C</td><td>35.4 C</td></tr>
+      <tr><td>Ribbon wall, 2 bar</td><td>95x allowable</td><td>0.83x allowable</td></tr>
+      <tr><td>Pressure drop</td><td>4.8 kPa</td><td>5.9 kPa</td></tr>
+      <tr><td>Mass, Wh/kg</td><td>15.8 kg, 209</td><td>18.2 kg, 182</td></tr>
     </table>
     <div class="legend">
-      <span class="sw" style="background:#3b6e8f"></span><span>2170 cells</span>
+      <span class="sw" style="background:#3b6e8f"></span><span>2170 cells (184)</span>
       <span class="sw" style="background:#cdd1d8"></span><span>Coolant ribbons</span>
-      <span class="sw" style="background:#e07a2f"></span><span>Thermal gap pads</span>
-      <span class="sw" style="background:#9ea8b3"></span><span>Inlet / outlet headers</span>
+      <span class="sw" style="background:#e07a2f"></span><span>Gap pads</span>
+      <span class="sw" style="background:#9ea8b3"></span><span>Headers and ports</span>
       <span class="sw" style="background:#2b2b2e"></span><span>Cell holders</span>
-      <span class="sw" style="background:#b87333"></span><span>Busbars</span>
+      <span class="sw" style="background:#b87333"></span><span>Busbars (exploded view)</span>
     </div>
+    <p style="font-size:12px;color:var(--ink2);margin-top:12px">Potting (V2), busbars and end plates are hidden so the cells stay visible.
+       Independent study; not affiliated with Tesla, Inc.</p>
   </aside>
 </main>
 <script>
-  const mv = document.getElementById('mv'), a = document.getElementById('b-asm'), e = document.getElementById('b-exp');
-  function set(src, on, off) { mv.src = src; on.classList.add('on'); off.classList.remove('on'); }
-  a.onclick = () => set('model.glb', a, e);
-  e.onclick = () => set('model_exploded.glb', e, a);
+  const mv = document.getElementById('mv');
+  const st = { v: 'v2', exp: false };
+  const btn = id => document.getElementById(id);
+  function render() {
+    const base = st.v === 'v1' ? 'model' : 'model_v2';
+    mv.src = base + (st.exp ? '_exploded' : '') + '.glb';
+    btn('b-v1').classList.toggle('on', st.v === 'v1'); btn('b-v2').classList.toggle('on', st.v === 'v2');
+    btn('b-asm').classList.toggle('on', !st.exp); btn('b-exp').classList.toggle('on', st.exp);
+    document.querySelectorAll('.hot').forEach(h => { h.hidden = st.exp || !h.dataset.v.split(' ').includes(st.v); });
+  }
+  btn('b-v1').onclick = () => { st.v = 'v1'; render(); };
+  btn('b-v2').onclick = () => { st.v = 'v2'; render(); };
+  btn('b-asm').onclick = () => { st.exp = false; render(); };
+  btn('b-exp').onclick = () => { st.exp = true; render(); };
+  render();
 </script>
 </body>
 </html>

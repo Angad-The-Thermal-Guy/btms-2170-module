@@ -36,7 +36,7 @@ def solve(p: dict, layout: str = "Z", flow_Lpm: float | None = None) -> dict:
     x_min = -G.D / 2
     x_max = x_min + G.hdr_len
     n = len(xs)
-    R_ch = laminar_resistance(p, G.ch_w, G.ch_h, G.L)
+    R_ch = laminar_resistance(p, G.ch_w, G.port_h, G.L) / G.n_ports     # ports in parallel
 
     def seg(l):
         return laminar_resistance(p, G.hdr_in_w, G.hdr_in_h, l)

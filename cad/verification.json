@@ -1,0 +1,3805 @@
+{
+ "v1": {
+  "version": "v1",
+  "bodies_solidcraft": 208,
+  "bodies_matched": 208,
+  "unmatched_cadquery": [],
+  "unmatched_solidcraft": [],
+  "worst_rel_volume_err": 6.799624908220927e-07,
+  "worst_bbox_err_mm": 3.888325767320566e-05,
+  "total_volume_cadquery_mm3": 5622785.719859642,
+  "total_volume_solidcraft_mm3": 5622785.562326373,
+  "total_rel_err": 2.8016944204855078e-08,
+  "tolerance_rel": 1e-06,
+  "pass": true,
+  "bodies": [
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_00",
+    "solidcraft": "CELL_A",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.7763568394002505e-15
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_00",
+    "solidcraft": "CELL_B",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 3.3306690738754696e-16
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_01",
+    "solidcraft": "CELL_A (5)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.7763568394002505e-15
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_01",
+    "solidcraft": "CELL_B (5)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_02",
+    "solidcraft": "CELL_A (9)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 7.105427357601002e-15
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_02",
+    "solidcraft": "CELL_B (9)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 0.0
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_03",
+    "solidcraft": "CELL_A (13)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 1.5004918950753562e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_03",
+    "solidcraft": "CELL_B (13)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 1.5004918950753562e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_04",
+    "solidcraft": "CELL_A (17)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 3.000983790150711e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_04",
+    "solidcraft": "CELL_B (17)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_05",
+    "solidcraft": "CELL_A (21)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 1.5004918950753562e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_05",
+    "solidcraft": "CELL_B (21)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 0.0
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_06",
+    "solidcraft": "CELL_A (25)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 1.5004918950753557e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_06",
+    "solidcraft": "CELL_B (25)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079194,
+    "rel_err": 1.0503443265527505e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_07",
+    "solidcraft": "CELL_A (29)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_07",
+    "solidcraft": "CELL_B (29)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079213,
+    "rel_err": 3.0009837901507135e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_08",
+    "solidcraft": "CELL_A (33)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_08",
+    "solidcraft": "CELL_B (33)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407921,
+    "rel_err": 4.501475685226071e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_09",
+    "solidcraft": "CELL_A (37)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_09",
+    "solidcraft": "CELL_B (37)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079213,
+    "rel_err": 3.0009837901507135e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_10",
+    "solidcraft": "CELL_A (41)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 4.501475685226067e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_10",
+    "solidcraft": "CELL_B (41)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407921,
+    "rel_err": 4.501475685226071e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_11",
+    "solidcraft": "CELL_A (45)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 1.2003935160602836e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_11",
+    "solidcraft": "CELL_B (45)",
+    "V_cadquery_mm3": 24245.241304079216,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 6.001967580301422e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_12",
+    "solidcraft": "CELL_A (49)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_12",
+    "solidcraft": "CELL_B (49)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.5004918950753537e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_13",
+    "solidcraft": "CELL_A (53)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407928,
+    "rel_err": 2.4007870321205637e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_13",
+    "solidcraft": "CELL_B (53)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 7.502459475376774e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_14",
+    "solidcraft": "CELL_A (57)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_14",
+    "solidcraft": "CELL_B (57)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_15",
+    "solidcraft": "CELL_A (61)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079267,
+    "rel_err": 1.800590274090424e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_15",
+    "solidcraft": "CELL_B (61)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 1.050344326552748e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_16",
+    "solidcraft": "CELL_A (65)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 7.502459475376774e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_16",
+    "solidcraft": "CELL_B (65)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_17",
+    "solidcraft": "CELL_A (69)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_17",
+    "solidcraft": "CELL_B (69)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 7.502459475376774e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_18",
+    "solidcraft": "CELL_A (73)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 9.002951370452128e-16,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_18",
+    "solidcraft": "CELL_B (73)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.3504427055678185e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_19",
+    "solidcraft": "CELL_A (77)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 7.502459475376774e-16,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_19",
+    "solidcraft": "CELL_B (77)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 7.502459475376774e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_20",
+    "solidcraft": "CELL_A (81)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_20",
+    "solidcraft": "CELL_B (81)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_21",
+    "solidcraft": "CELL_A (85)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 1.050344326552748e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_21",
+    "solidcraft": "CELL_B (85)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079267,
+    "rel_err": 1.800590274090424e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_22",
+    "solidcraft": "CELL_A (89)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.5004918950753537e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_22",
+    "solidcraft": "CELL_B (89)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 9.002951370452128e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_00",
+    "solidcraft": "CELL_A (2)",
+    "V_cadquery_mm3": 24245.24130407923,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 1.5004918950753557e-16,
+    "bbox_err_mm": 1.7763568394002505e-15
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_00",
+    "solidcraft": "CELL_B (2)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_01",
+    "solidcraft": "CELL_A (6)",
+    "V_cadquery_mm3": 24245.24130407923,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 1.5004918950753557e-16,
+    "bbox_err_mm": 0.0
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_01",
+    "solidcraft": "CELL_B (6)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_02",
+    "solidcraft": "CELL_A (10)",
+    "V_cadquery_mm3": 24245.24130407923,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 1.5004918950753557e-16,
+    "bbox_err_mm": 7.105427357601002e-15
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_02",
+    "solidcraft": "CELL_B (10)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_03",
+    "solidcraft": "CELL_A (14)",
+    "V_cadquery_mm3": 24245.24130407923,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 3.000983790150712e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_03",
+    "solidcraft": "CELL_B (14)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_04",
+    "solidcraft": "CELL_A (18)",
+    "V_cadquery_mm3": 24245.24130407923,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_04",
+    "solidcraft": "CELL_B (18)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_05",
+    "solidcraft": "CELL_A (22)",
+    "V_cadquery_mm3": 24245.24130407923,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 3.000983790150712e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_05",
+    "solidcraft": "CELL_B (22)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_06",
+    "solidcraft": "CELL_A (26)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 1.5004918950753557e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_06",
+    "solidcraft": "CELL_B (26)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079194,
+    "rel_err": 1.0503443265527505e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_07",
+    "solidcraft": "CELL_A (30)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079238,
+    "rel_err": 7.502459475376775e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_07",
+    "solidcraft": "CELL_B (30)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.2413040792,
+    "rel_err": 7.502459475376787e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_08",
+    "solidcraft": "CELL_A (34)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_08",
+    "solidcraft": "CELL_B (34)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.2413040792,
+    "rel_err": 7.502459475376787e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_09",
+    "solidcraft": "CELL_A (38)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_09",
+    "solidcraft": "CELL_B (38)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.2413040792,
+    "rel_err": 7.502459475376787e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_10",
+    "solidcraft": "CELL_A (42)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_10",
+    "solidcraft": "CELL_B (42)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079205,
+    "rel_err": 6.001967580301429e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_11",
+    "solidcraft": "CELL_A (46)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_11",
+    "solidcraft": "CELL_B (46)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 3.0009837901507115e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_12",
+    "solidcraft": "CELL_A (50)",
+    "V_cadquery_mm3": 24245.241304079216,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.8005902740904243e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_12",
+    "solidcraft": "CELL_B (50)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_13",
+    "solidcraft": "CELL_A (54)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079274,
+    "rel_err": 2.100688653105494e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_13",
+    "solidcraft": "CELL_B (54)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 1.2003935160602836e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_14",
+    "solidcraft": "CELL_A (58)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_14",
+    "solidcraft": "CELL_B (58)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_15",
+    "solidcraft": "CELL_A (62)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.3504427055678185e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_15",
+    "solidcraft": "CELL_B (62)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_16",
+    "solidcraft": "CELL_A (66)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 9.002951370452128e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_16",
+    "solidcraft": "CELL_B (66)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_17",
+    "solidcraft": "CELL_A (70)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.5004918950753537e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_17",
+    "solidcraft": "CELL_B (70)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_18",
+    "solidcraft": "CELL_A (74)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.5004918950753537e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_18",
+    "solidcraft": "CELL_B (74)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079238,
+    "rel_err": 7.502459475376775e-16,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_19",
+    "solidcraft": "CELL_A (78)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_19",
+    "solidcraft": "CELL_B (78)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_20",
+    "solidcraft": "CELL_A (82)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_20",
+    "solidcraft": "CELL_B (82)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079238,
+    "rel_err": 7.502459475376775e-16,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_21",
+    "solidcraft": "CELL_A (86)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.3504427055678185e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_21",
+    "solidcraft": "CELL_B (86)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079264,
+    "rel_err": 1.8005902740904243e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_22",
+    "solidcraft": "CELL_A (90)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.3504427055678185e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_22",
+    "solidcraft": "CELL_B (90)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_00",
+    "solidcraft": "CELL_A (3)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 1.500491895075356e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_00",
+    "solidcraft": "CELL_B (3)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_01",
+    "solidcraft": "CELL_A (7)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_01",
+    "solidcraft": "CELL_B (7)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_02",
+    "solidcraft": "CELL_A (11)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_02",
+    "solidcraft": "CELL_B (11)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_03",
+    "solidcraft": "CELL_A (15)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_03",
+    "solidcraft": "CELL_B (15)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_04",
+    "solidcraft": "CELL_A (19)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_04",
+    "solidcraft": "CELL_B (19)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079213,
+    "rel_err": 4.50147568522607e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_05",
+    "solidcraft": "CELL_A (23)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_05",
+    "solidcraft": "CELL_B (23)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 1.5004918950753565e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_06",
+    "solidcraft": "CELL_A (27)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 1.5004918950753557e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_06",
+    "solidcraft": "CELL_B (27)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079194,
+    "rel_err": 1.0503443265527505e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_07",
+    "solidcraft": "CELL_A (31)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 4.501475685226067e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_07",
+    "solidcraft": "CELL_B (31)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079213,
+    "rel_err": 3.0009837901507135e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_08",
+    "solidcraft": "CELL_A (35)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 3.0009837901507115e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_08",
+    "solidcraft": "CELL_B (35)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079205,
+    "rel_err": 6.001967580301429e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_09",
+    "solidcraft": "CELL_A (39)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_09",
+    "solidcraft": "CELL_B (39)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407921,
+    "rel_err": 4.501475685226071e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_10",
+    "solidcraft": "CELL_A (43)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_10",
+    "solidcraft": "CELL_B (43)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079205,
+    "rel_err": 6.001967580301429e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_11",
+    "solidcraft": "CELL_A (47)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 1.2003935160602836e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_11",
+    "solidcraft": "CELL_B (47)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 3.0009837901507115e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_12",
+    "solidcraft": "CELL_A (51)",
+    "V_cadquery_mm3": 24245.241304079213,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.6505410845828896e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_12",
+    "solidcraft": "CELL_B (51)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_13",
+    "solidcraft": "CELL_A (55)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407927,
+    "rel_err": 2.1006886531054942e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_13",
+    "solidcraft": "CELL_B (55)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.5004918950753539e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_14",
+    "solidcraft": "CELL_A (59)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_14",
+    "solidcraft": "CELL_B (59)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_15",
+    "solidcraft": "CELL_A (63)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_15",
+    "solidcraft": "CELL_B (63)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.5004918950753539e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_16",
+    "solidcraft": "CELL_A (67)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_16",
+    "solidcraft": "CELL_B (67)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_17",
+    "solidcraft": "CELL_A (71)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_17",
+    "solidcraft": "CELL_B (71)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_18",
+    "solidcraft": "CELL_A (75)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_18",
+    "solidcraft": "CELL_B (75)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_19",
+    "solidcraft": "CELL_A (79)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_19",
+    "solidcraft": "CELL_B (79)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_20",
+    "solidcraft": "CELL_A (83)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_20",
+    "solidcraft": "CELL_B (83)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_21",
+    "solidcraft": "CELL_A (87)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_21",
+    "solidcraft": "CELL_B (87)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079267,
+    "rel_err": 1.9506394635979593e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_22",
+    "solidcraft": "CELL_A (91)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_22",
+    "solidcraft": "CELL_B (91)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_00",
+    "solidcraft": "CELL_A (4)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_00",
+    "solidcraft": "CELL_B (4)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 1.500491895075356e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_01",
+    "solidcraft": "CELL_A (8)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_01",
+    "solidcraft": "CELL_B (8)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 1.5004918950753555e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_02",
+    "solidcraft": "CELL_A (12)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079213,
+    "rel_err": 3.0009837901507135e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_02",
+    "solidcraft": "CELL_B (12)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 0.0,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_03",
+    "solidcraft": "CELL_A (16)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 1.5004918950753565e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_03",
+    "solidcraft": "CELL_B (16)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 1.5004918950753555e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_04",
+    "solidcraft": "CELL_A (20)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_04",
+    "solidcraft": "CELL_B (20)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 1.500491895075356e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_05",
+    "solidcraft": "CELL_A (24)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 1.500491895075356e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_05",
+    "solidcraft": "CELL_B (24)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 1.5004918950753555e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_06",
+    "solidcraft": "CELL_A (28)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 1.500491895075356e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_06",
+    "solidcraft": "CELL_B (28)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407921,
+    "rel_err": 6.001967580301428e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_07",
+    "solidcraft": "CELL_A (32)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 3.0009837901507115e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_07",
+    "solidcraft": "CELL_B (32)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 1.5004918950753562e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_08",
+    "solidcraft": "CELL_A (36)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 1.500491895075356e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_08",
+    "solidcraft": "CELL_B (36)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 1.5004918950753562e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_09",
+    "solidcraft": "CELL_A (40)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_09",
+    "solidcraft": "CELL_B (40)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407921,
+    "rel_err": 6.001967580301428e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_10",
+    "solidcraft": "CELL_A (44)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 3.0009837901507115e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_10",
+    "solidcraft": "CELL_B (44)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_11",
+    "solidcraft": "CELL_A (48)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_11",
+    "solidcraft": "CELL_B (48)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_12",
+    "solidcraft": "CELL_A (52)",
+    "V_cadquery_mm3": 24245.241304079216,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.5004918950753543e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_12",
+    "solidcraft": "CELL_B (52)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.3504427055678185e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_13",
+    "solidcraft": "CELL_A (56)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079278,
+    "rel_err": 2.400787032120564e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_13",
+    "solidcraft": "CELL_B (56)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.3504427055678185e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_14",
+    "solidcraft": "CELL_A (60)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_14",
+    "solidcraft": "CELL_B (60)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.3504427055678185e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_15",
+    "solidcraft": "CELL_A (64)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407927,
+    "rel_err": 2.1006886531054942e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_15",
+    "solidcraft": "CELL_B (64)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.3504427055678185e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_16",
+    "solidcraft": "CELL_A (68)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 3.0009837901507115e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_16",
+    "solidcraft": "CELL_B (68)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.3504427055678185e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_17",
+    "solidcraft": "CELL_A (72)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.5004918950753539e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_17",
+    "solidcraft": "CELL_B (72)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 7.502459475376774e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_18",
+    "solidcraft": "CELL_A (76)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_18",
+    "solidcraft": "CELL_B (76)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 1.050344326552748e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_19",
+    "solidcraft": "CELL_A (80)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_19",
+    "solidcraft": "CELL_B (80)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 7.502459475376774e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_20",
+    "solidcraft": "CELL_A (84)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_20",
+    "solidcraft": "CELL_B (84)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 9.002951370452128e-16,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_21",
+    "solidcraft": "CELL_A (88)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 1.2003935160602836e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_21",
+    "solidcraft": "CELL_B (88)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079293,
+    "rel_err": 2.850934600643168e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_22",
+    "solidcraft": "CELL_A (92)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.5004918950753539e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_22",
+    "solidcraft": "CELL_B (92)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 9.002951370452128e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "ribbons",
+    "cadquery": "COOLANT_RIBBON_0",
+    "solidcraft": "COOLANT_RIBBON_0",
+    "V_cadquery_mm3": 23703.679999999855,
+    "V_solidcraft_mm3": 23703.68000000001,
+    "rel_err": 6.5995275292673366e-15,
+    "bbox_err_mm": 1.1167423537017385e-06
+   },
+   {
+    "group": "ribbons",
+    "cadquery": "COOLANT_RIBBON_1",
+    "solidcraft": "COOLANT_RIBBON_0 (2)",
+    "V_cadquery_mm3": 23703.68000000021,
+    "V_solidcraft_mm3": 23703.67999999992,
+    "rel_err": 1.2278190752125325e-14,
+    "bbox_err_mm": 1.1167423537017385e-06
+   },
+   {
+    "group": "ribbons",
+    "cadquery": "COOLANT_RIBBON_2",
+    "solidcraft": "COOLANT_RIBBON_0 (3)",
+    "V_cadquery_mm3": 23703.68000000021,
+    "V_solidcraft_mm3": 23703.67999999991,
+    "rel_err": 1.273862290533003e-14,
+    "bbox_err_mm": 1.1167423537017385e-06
+   },
+   {
+    "group": "pads",
+    "cadquery": "PAD_A_0",
+    "solidcraft": "PAD_A_0",
+    "V_cadquery_mm3": 14448.0,
+    "V_solidcraft_mm3": 14448.0,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.1167423501490248e-06
+   },
+   {
+    "group": "pads",
+    "cadquery": "PAD_B_0",
+    "solidcraft": "PAD_B_0",
+    "V_cadquery_mm3": 14448.0,
+    "V_solidcraft_mm3": 14448.0,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.1167423537017385e-06
+   },
+   {
+    "group": "pads",
+    "cadquery": "PAD_A_1",
+    "solidcraft": "PAD_A_0 (2)",
+    "V_cadquery_mm3": 14448.0,
+    "V_solidcraft_mm3": 14448.0,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.1167423537017385e-06
+   },
+   {
+    "group": "pads",
+    "cadquery": "PAD_B_1",
+    "solidcraft": "PAD_B_0 (2)",
+    "V_cadquery_mm3": 14448.0,
+    "V_solidcraft_mm3": 14448.0,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.1167423537017385e-06
+   },
+   {
+    "group": "pads",
+    "cadquery": "PAD_A_2",
+    "solidcraft": "PAD_A_0 (3)",
+    "V_cadquery_mm3": 14448.0,
+    "V_solidcraft_mm3": 14448.0,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.1167423537017385e-06
+   },
+   {
+    "group": "pads",
+    "cadquery": "PAD_B_2",
+    "solidcraft": "PAD_B_0 (3)",
+    "V_cadquery_mm3": 14448.0,
+    "V_solidcraft_mm3": 14448.0,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.1167423537017385e-06
+   },
+   {
+    "group": "headers",
+    "cadquery": "HEADER_IN",
+    "solidcraft": "HEADER_IN_OUTER",
+    "V_cadquery_mm3": 36758.962315433455,
+    "V_solidcraft_mm3": 36758.95380000002,
+    "rel_err": 2.3165603362258304e-07,
+    "bbox_err_mm": 3.888325767320566e-05
+   },
+   {
+    "group": "headers",
+    "cadquery": "HEADER_OUT",
+    "solidcraft": "HEADER_OUT_OUTER",
+    "V_cadquery_mm3": 36758.96231543344,
+    "V_solidcraft_mm3": 36758.95380000002,
+    "rel_err": 2.31656033226709e-07,
+    "bbox_err_mm": 3.888325767320566e-05
+   },
+   {
+    "group": "holders",
+    "cadquery": "HOLDER_BOTTOM",
+    "solidcraft": "HOLDER_BOTTOM",
+    "V_cadquery_mm3": 59014.35687541828,
+    "V_solidcraft_mm3": 59014.31674789647,
+    "rel_err": 6.799624908220927e-07,
+    "bbox_err_mm": 3.888325767320566e-05
+   },
+   {
+    "group": "holders",
+    "cadquery": "HOLDER_TOP",
+    "solidcraft": "HOLDER_TOP",
+    "V_cadquery_mm3": 59014.35687541828,
+    "V_solidcraft_mm3": 59014.31674789647,
+    "rel_err": 6.799624908220927e-07,
+    "bbox_err_mm": 3.888325767320566e-05
+   },
+   {
+    "group": "base",
+    "cadquery": "BASE_PLATE",
+    "solidcraft": "BASE_PLATE",
+    "V_cadquery_mm3": 295586.67845727375,
+    "V_solidcraft_mm3": 295586.6135999999,
+    "rel_err": 2.1941884660584057e-07,
+    "bbox_err_mm": 3.888325767320566e-05
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_BOTTOM_0",
+    "solidcraft": "BUSBAR_BOTTOM_0",
+    "V_cadquery_mm3": 20667.120383760943,
+    "V_solidcraft_mm3": 20667.12096,
+    "rel_err": 2.7881922137311157e-08,
+    "bbox_err_mm": 1.1167423537017385e-06
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_TOP_0",
+    "solidcraft": "BUSBAR_TOP_0",
+    "V_cadquery_mm3": 20667.120383760943,
+    "V_solidcraft_mm3": 20667.12096,
+    "rel_err": 2.7881922137311157e-08,
+    "bbox_err_mm": 1.1167423537017385e-06
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_BOTTOM_1",
+    "solidcraft": "BUSBAR_BOTTOM_0 (2)",
+    "V_cadquery_mm3": 20667.120383760943,
+    "V_solidcraft_mm3": 20667.12096,
+    "rel_err": 2.7881922137311157e-08,
+    "bbox_err_mm": 1.1167423537017385e-06
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_TOP_1",
+    "solidcraft": "BUSBAR_TOP_0 (2)",
+    "V_cadquery_mm3": 20667.120383760943,
+    "V_solidcraft_mm3": 20667.12096,
+    "rel_err": 2.7881922137311157e-08,
+    "bbox_err_mm": 1.1167423537017385e-06
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_BOTTOM_2",
+    "solidcraft": "BUSBAR_BOTTOM_0 (3)",
+    "V_cadquery_mm3": 20667.120383760946,
+    "V_solidcraft_mm3": 20667.12096,
+    "rel_err": 2.7881921961283794e-08,
+    "bbox_err_mm": 1.1167423394908838e-06
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_TOP_2",
+    "solidcraft": "BUSBAR_TOP_0 (3)",
+    "V_cadquery_mm3": 20667.120383760946,
+    "V_solidcraft_mm3": 20667.12096,
+    "rel_err": 2.7881921961283794e-08,
+    "bbox_err_mm": 1.1167423394908838e-06
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_BOTTOM_3",
+    "solidcraft": "BUSBAR_BOTTOM_0 (4)",
+    "V_cadquery_mm3": 20667.12038376094,
+    "V_solidcraft_mm3": 20667.12096,
+    "rel_err": 2.788192231333852e-08,
+    "bbox_err_mm": 1.1167423394908838e-06
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_TOP_3",
+    "solidcraft": "BUSBAR_TOP_0 (4)",
+    "V_cadquery_mm3": 20667.12038376094,
+    "V_solidcraft_mm3": 20667.12096,
+    "rel_err": 2.788192231333852e-08,
+    "bbox_err_mm": 1.1167423394908838e-06
+   },
+   {
+    "group": "endplates",
+    "cadquery": "END_PLATE_A",
+    "solidcraft": "END_PLATE_A",
+    "V_cadquery_mm3": 175696.0,
+    "V_solidcraft_mm3": 175695.99999999997,
+    "rel_err": 1.6564879369327536e-16,
+    "bbox_err_mm": 0.0
+   },
+   {
+    "group": "endplates",
+    "cadquery": "END_PLATE_B",
+    "solidcraft": "END_PLATE_B",
+    "V_cadquery_mm3": 175696.0,
+    "V_solidcraft_mm3": 175695.99999999997,
+    "rel_err": 1.6564879369327536e-16,
+    "bbox_err_mm": 3.888325767320566e-05
+   }
+  ]
+ },
+ "v2": {
+  "version": "v2",
+  "bodies_solidcraft": 211,
+  "bodies_matched": 211,
+  "unmatched_cadquery": [],
+  "unmatched_solidcraft": [],
+  "worst_rel_volume_err": 1.0020679277761632e-10,
+  "worst_bbox_err_mm": 1.2710188457276672e-10,
+  "total_volume_cadquery_mm3": 7071576.421676407,
+  "total_volume_solidcraft_mm3": 7071576.421819695,
+  "total_rel_err": 2.02626155994497e-11,
+  "tolerance_rel": 1e-06,
+  "pass": true,
+  "bodies": [
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_00",
+    "solidcraft": "CELL_A",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.7763568394002505e-15
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_00",
+    "solidcraft": "CELL_B",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 3.3306690738754696e-16
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_01",
+    "solidcraft": "CELL_A (5)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.7763568394002505e-15
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_01",
+    "solidcraft": "CELL_B (5)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_02",
+    "solidcraft": "CELL_A (9)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 7.105427357601002e-15
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_02",
+    "solidcraft": "CELL_B (9)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 0.0
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_03",
+    "solidcraft": "CELL_A (13)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 1.5004918950753562e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_03",
+    "solidcraft": "CELL_B (13)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 1.5004918950753562e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_04",
+    "solidcraft": "CELL_A (17)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 3.000983790150711e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_04",
+    "solidcraft": "CELL_B (17)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_05",
+    "solidcraft": "CELL_A (21)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 1.5004918950753562e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_05",
+    "solidcraft": "CELL_B (21)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 0.0
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_06",
+    "solidcraft": "CELL_A (25)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 1.5004918950753557e-16,
+    "bbox_err_mm": 1.4210854715202004e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_06",
+    "solidcraft": "CELL_B (25)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079194,
+    "rel_err": 1.0503443265527505e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_07",
+    "solidcraft": "CELL_A (29)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_07",
+    "solidcraft": "CELL_B (29)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079213,
+    "rel_err": 3.0009837901507135e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_08",
+    "solidcraft": "CELL_A (33)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_08",
+    "solidcraft": "CELL_B (33)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407921,
+    "rel_err": 4.501475685226071e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_09",
+    "solidcraft": "CELL_A (37)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_09",
+    "solidcraft": "CELL_B (37)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079213,
+    "rel_err": 3.0009837901507135e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_10",
+    "solidcraft": "CELL_A (41)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 4.501475685226067e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_10",
+    "solidcraft": "CELL_B (41)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407921,
+    "rel_err": 4.501475685226071e-16,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_11",
+    "solidcraft": "CELL_A (45)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 1.2003935160602836e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_11",
+    "solidcraft": "CELL_B (45)",
+    "V_cadquery_mm3": 24245.241304079216,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 6.001967580301422e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_12",
+    "solidcraft": "CELL_A (49)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 2.842170943040401e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_12",
+    "solidcraft": "CELL_B (49)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.5004918950753537e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_13",
+    "solidcraft": "CELL_A (53)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407928,
+    "rel_err": 2.4007870321205637e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_13",
+    "solidcraft": "CELL_B (53)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 7.502459475376774e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_14",
+    "solidcraft": "CELL_A (57)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_14",
+    "solidcraft": "CELL_B (57)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_15",
+    "solidcraft": "CELL_A (61)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079267,
+    "rel_err": 1.800590274090424e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_15",
+    "solidcraft": "CELL_B (61)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 1.050344326552748e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_16",
+    "solidcraft": "CELL_A (65)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 7.502459475376774e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_16",
+    "solidcraft": "CELL_B (65)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_17",
+    "solidcraft": "CELL_A (69)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_17",
+    "solidcraft": "CELL_B (69)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 7.502459475376774e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_18",
+    "solidcraft": "CELL_A (73)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 9.002951370452128e-16,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_18",
+    "solidcraft": "CELL_B (73)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.3504427055678185e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_19",
+    "solidcraft": "CELL_A (77)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 7.502459475376774e-16,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_19",
+    "solidcraft": "CELL_B (77)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 7.502459475376774e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_20",
+    "solidcraft": "CELL_A (81)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_20",
+    "solidcraft": "CELL_B (81)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 1.1368683772161603e-13
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_21",
+    "solidcraft": "CELL_A (85)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 1.050344326552748e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_21",
+    "solidcraft": "CELL_B (85)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079267,
+    "rel_err": 1.800590274090424e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b0_22",
+    "solidcraft": "CELL_A (89)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.5004918950753537e-15,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b0_22",
+    "solidcraft": "CELL_B (89)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 9.002951370452128e-16,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_00",
+    "solidcraft": "CELL_A (2)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 1.500491895075356e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_00",
+    "solidcraft": "CELL_B (2)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 1.5004918950753562e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_01",
+    "solidcraft": "CELL_A (6)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 0.0,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_01",
+    "solidcraft": "CELL_B (6)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 1.5004918950753562e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_02",
+    "solidcraft": "CELL_A (10)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 0.0,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_02",
+    "solidcraft": "CELL_B (10)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_03",
+    "solidcraft": "CELL_A (14)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 1.5004918950753555e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_03",
+    "solidcraft": "CELL_B (14)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_04",
+    "solidcraft": "CELL_A (18)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 0.0,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_04",
+    "solidcraft": "CELL_B (18)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_05",
+    "solidcraft": "CELL_A (22)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 0.0,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_05",
+    "solidcraft": "CELL_B (22)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_06",
+    "solidcraft": "CELL_A (26)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 3.000983790150711e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_06",
+    "solidcraft": "CELL_B (26)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407919,
+    "rel_err": 1.2003935160602864e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_07",
+    "solidcraft": "CELL_A (30)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_07",
+    "solidcraft": "CELL_B (30)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.2413040792,
+    "rel_err": 7.502459475376787e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_08",
+    "solidcraft": "CELL_A (34)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_08",
+    "solidcraft": "CELL_B (34)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079194,
+    "rel_err": 1.0503443265527505e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_09",
+    "solidcraft": "CELL_A (38)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_09",
+    "solidcraft": "CELL_B (38)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079198,
+    "rel_err": 9.002951370452145e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_10",
+    "solidcraft": "CELL_A (42)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079238,
+    "rel_err": 7.502459475376775e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_10",
+    "solidcraft": "CELL_B (42)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079213,
+    "rel_err": 3.0009837901507135e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_11",
+    "solidcraft": "CELL_A (46)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_11",
+    "solidcraft": "CELL_B (46)",
+    "V_cadquery_mm3": 24245.241304079213,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 3.0009837901507125e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_12",
+    "solidcraft": "CELL_A (50)",
+    "V_cadquery_mm3": 24245.241304079216,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.6505410845828894e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_12",
+    "solidcraft": "CELL_B (50)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.2003935160602832e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_13",
+    "solidcraft": "CELL_A (54)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079267,
+    "rel_err": 1.9506394635979593e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_13",
+    "solidcraft": "CELL_B (54)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 7.502459475376773e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_14",
+    "solidcraft": "CELL_A (58)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.5004918950753539e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_14",
+    "solidcraft": "CELL_B (58)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 9.002951370452126e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_15",
+    "solidcraft": "CELL_A (62)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079267,
+    "rel_err": 1.9506394635979593e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_15",
+    "solidcraft": "CELL_B (62)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 7.502459475376773e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_16",
+    "solidcraft": "CELL_A (66)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 1.2003935160602836e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_16",
+    "solidcraft": "CELL_B (66)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 7.502459475376773e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_17",
+    "solidcraft": "CELL_A (70)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.5004918950753539e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_17",
+    "solidcraft": "CELL_B (70)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.0503443265527479e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_18",
+    "solidcraft": "CELL_A (74)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.5004918950753539e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_18",
+    "solidcraft": "CELL_B (74)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 9.002951370452126e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_19",
+    "solidcraft": "CELL_A (78)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_19",
+    "solidcraft": "CELL_B (78)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079238,
+    "rel_err": 4.501475685226066e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_20",
+    "solidcraft": "CELL_A (82)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_20",
+    "solidcraft": "CELL_B (82)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 7.502459475376773e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_21",
+    "solidcraft": "CELL_A (86)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_21",
+    "solidcraft": "CELL_B (86)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079267,
+    "rel_err": 1.6505410845828886e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b1_22",
+    "solidcraft": "CELL_A (90)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b1_22",
+    "solidcraft": "CELL_B (90)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 7.502459475376773e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_00",
+    "solidcraft": "CELL_A (3)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_00",
+    "solidcraft": "CELL_B (3)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 1.5004918950753562e-16,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_01",
+    "solidcraft": "CELL_A (7)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_01",
+    "solidcraft": "CELL_B (7)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_02",
+    "solidcraft": "CELL_A (11)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_02",
+    "solidcraft": "CELL_B (11)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_03",
+    "solidcraft": "CELL_A (15)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_03",
+    "solidcraft": "CELL_B (15)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_04",
+    "solidcraft": "CELL_A (19)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_04",
+    "solidcraft": "CELL_B (19)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_05",
+    "solidcraft": "CELL_A (23)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_05",
+    "solidcraft": "CELL_B (23)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407922,
+    "rel_err": 1.5004918950753562e-16,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_06",
+    "solidcraft": "CELL_A (27)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 3.0009837901507115e-16,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_06",
+    "solidcraft": "CELL_B (27)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079194,
+    "rel_err": 1.0503443265527505e-15,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_07",
+    "solidcraft": "CELL_A (31)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 3.0009837901507115e-16,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_07",
+    "solidcraft": "CELL_B (31)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079205,
+    "rel_err": 6.001967580301429e-16,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_08",
+    "solidcraft": "CELL_A (35)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 3.0009837901507115e-16,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_08",
+    "solidcraft": "CELL_B (35)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.2413040792,
+    "rel_err": 7.502459475376787e-16,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_09",
+    "solidcraft": "CELL_A (39)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_09",
+    "solidcraft": "CELL_B (39)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407921,
+    "rel_err": 4.501475685226071e-16,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_10",
+    "solidcraft": "CELL_A (43)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079238,
+    "rel_err": 7.502459475376775e-16,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_10",
+    "solidcraft": "CELL_B (43)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079213,
+    "rel_err": 3.0009837901507135e-16,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_11",
+    "solidcraft": "CELL_A (47)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079238,
+    "rel_err": 7.502459475376775e-16,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_11",
+    "solidcraft": "CELL_B (47)",
+    "V_cadquery_mm3": 24245.241304079213,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 9.002951370452132e-16,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_12",
+    "solidcraft": "CELL_A (51)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_12",
+    "solidcraft": "CELL_B (51)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_13",
+    "solidcraft": "CELL_A (55)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407927,
+    "rel_err": 2.1006886531054942e-15,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_13",
+    "solidcraft": "CELL_B (55)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_14",
+    "solidcraft": "CELL_A (59)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.5004918950753539e-15,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_14",
+    "solidcraft": "CELL_B (59)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_15",
+    "solidcraft": "CELL_A (63)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_15",
+    "solidcraft": "CELL_B (63)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_16",
+    "solidcraft": "CELL_A (67)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_16",
+    "solidcraft": "CELL_B (67)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_17",
+    "solidcraft": "CELL_A (71)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_17",
+    "solidcraft": "CELL_B (71)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_18",
+    "solidcraft": "CELL_A (75)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_18",
+    "solidcraft": "CELL_B (75)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.5004918950753539e-15,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_19",
+    "solidcraft": "CELL_A (79)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407925,
+    "rel_err": 1.2003935160602836e-15,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_19",
+    "solidcraft": "CELL_B (79)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_20",
+    "solidcraft": "CELL_A (83)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 4.501475685226067e-16,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_20",
+    "solidcraft": "CELL_B (83)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.5004918950753539e-15,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_21",
+    "solidcraft": "CELL_A (87)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_21",
+    "solidcraft": "CELL_B (87)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079264,
+    "rel_err": 1.8005902740904243e-15,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b2_22",
+    "solidcraft": "CELL_A (91)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b2_22",
+    "solidcraft": "CELL_B (91)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.3504427055678187e-15,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_00",
+    "solidcraft": "CELL_A (4)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.2413040792,
+    "rel_err": 9.002951370452143e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_00",
+    "solidcraft": "CELL_B (4)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 1.500491895075356e-16,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_01",
+    "solidcraft": "CELL_A (8)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407921,
+    "rel_err": 6.001967580301428e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_01",
+    "solidcraft": "CELL_B (8)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 3.0009837901507105e-16,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_02",
+    "solidcraft": "CELL_A (12)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407921,
+    "rel_err": 4.501475685226071e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_02",
+    "solidcraft": "CELL_B (12)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079238,
+    "rel_err": 4.501475685226066e-16,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_03",
+    "solidcraft": "CELL_A (16)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079205,
+    "rel_err": 6.001967580301429e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_03",
+    "solidcraft": "CELL_B (16)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 1.5004918950753555e-16,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_04",
+    "solidcraft": "CELL_A (20)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407921,
+    "rel_err": 4.501475685226071e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_04",
+    "solidcraft": "CELL_B (20)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 1.500491895075356e-16,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_05",
+    "solidcraft": "CELL_A (24)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079205,
+    "rel_err": 6.001967580301429e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_05",
+    "solidcraft": "CELL_B (24)",
+    "V_cadquery_mm3": 24245.241304079227,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 1.500491895075356e-16,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_06",
+    "solidcraft": "CELL_A (28)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 4.501475685226067e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_06",
+    "solidcraft": "CELL_B (28)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.2413040792,
+    "rel_err": 9.002951370452143e-16,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_07",
+    "solidcraft": "CELL_A (32)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 3.0009837901507115e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_07",
+    "solidcraft": "CELL_B (32)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_08",
+    "solidcraft": "CELL_A (36)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079227,
+    "rel_err": 3.0009837901507115e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_08",
+    "solidcraft": "CELL_B (36)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079223,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_09",
+    "solidcraft": "CELL_A (40)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_09",
+    "solidcraft": "CELL_B (40)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_10",
+    "solidcraft": "CELL_A (44)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 4.501475685226067e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_10",
+    "solidcraft": "CELL_B (44)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079216,
+    "rel_err": 3.000983790150713e-16,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_11",
+    "solidcraft": "CELL_A (48)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079238,
+    "rel_err": 7.502459475376775e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_11",
+    "solidcraft": "CELL_B (48)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_12",
+    "solidcraft": "CELL_A (52)",
+    "V_cadquery_mm3": 24245.241304079216,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.2003935160602838e-15,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_12",
+    "solidcraft": "CELL_B (52)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079267,
+    "rel_err": 1.800590274090424e-15,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_13",
+    "solidcraft": "CELL_A (56)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079267,
+    "rel_err": 1.9506394635979593e-15,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_13",
+    "solidcraft": "CELL_B (56)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.5004918950753537e-15,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_14",
+    "solidcraft": "CELL_A (60)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407924,
+    "rel_err": 9.00295137045213e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_14",
+    "solidcraft": "CELL_B (60)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_15",
+    "solidcraft": "CELL_A (64)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407926,
+    "rel_err": 1.6505410845828892e-15,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_15",
+    "solidcraft": "CELL_B (64)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079264,
+    "rel_err": 1.6505410845828888e-15,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_16",
+    "solidcraft": "CELL_A (68)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_16",
+    "solidcraft": "CELL_B (68)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079267,
+    "rel_err": 1.800590274090424e-15,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_17",
+    "solidcraft": "CELL_A (72)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079238,
+    "rel_err": 7.502459475376775e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_17",
+    "solidcraft": "CELL_B (72)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079253,
+    "rel_err": 1.2003935160602834e-15,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_18",
+    "solidcraft": "CELL_A (76)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.24130407923,
+    "rel_err": 4.501475685226067e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_18",
+    "solidcraft": "CELL_B (76)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079264,
+    "rel_err": 1.6505410845828888e-15,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_19",
+    "solidcraft": "CELL_A (80)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079245,
+    "rel_err": 1.0503443265527483e-15,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_19",
+    "solidcraft": "CELL_B (80)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407927,
+    "rel_err": 1.950639463597959e-15,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_20",
+    "solidcraft": "CELL_A (84)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_20",
+    "solidcraft": "CELL_B (84)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.3504427055678185e-15,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_21",
+    "solidcraft": "CELL_A (88)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.5004918950753539e-15,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_21",
+    "solidcraft": "CELL_B (88)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.24130407928,
+    "rel_err": 2.4007870321205637e-15,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_A_b3_22",
+    "solidcraft": "CELL_A (92)",
+    "V_cadquery_mm3": 24245.24130407922,
+    "V_solidcraft_mm3": 24245.241304079234,
+    "rel_err": 6.001967580301421e-16,
+    "bbox_err_mm": 1.2708767371805152e-10
+   },
+   {
+    "group": "cells",
+    "cadquery": "CELL_B_b3_22",
+    "solidcraft": "CELL_B (92)",
+    "V_cadquery_mm3": 24245.241304079223,
+    "V_solidcraft_mm3": 24245.241304079256,
+    "rel_err": 1.3504427055678185e-15,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "ribbons",
+    "cadquery": "COOLANT_RIBBON_0",
+    "solidcraft": "COOLANT_RIBBON_0",
+    "V_cadquery_mm3": 25941.43999999992,
+    "V_solidcraft_mm3": 25941.44,
+    "rel_err": 3.085238666628286e-15,
+    "bbox_err_mm": 0.0
+   },
+   {
+    "group": "ribbons",
+    "cadquery": "COOLANT_RIBBON_1",
+    "solidcraft": "COOLANT_RIBBON_0 (2)",
+    "V_cadquery_mm3": 25941.440000000188,
+    "V_solidcraft_mm3": 25941.43999999991,
+    "rel_err": 1.065809721198866e-14,
+    "bbox_err_mm": 4.234834705130197e-11
+   },
+   {
+    "group": "ribbons",
+    "cadquery": "COOLANT_RIBBON_2",
+    "solidcraft": "COOLANT_RIBBON_0 (3)",
+    "V_cadquery_mm3": 25941.44000000023,
+    "V_solidcraft_mm3": 25941.43999999991,
+    "rel_err": 1.2340954666513187e-14,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "pads",
+    "cadquery": "PAD_A_0",
+    "solidcraft": "PAD_A_0",
+    "V_cadquery_mm3": 13610.784734248515,
+    "V_solidcraft_mm3": 13610.784734246412,
+    "rel_err": 1.5449158821887967e-13,
+    "bbox_err_mm": 1.0658141036401503e-13
+   },
+   {
+    "group": "pads",
+    "cadquery": "PAD_B_0",
+    "solidcraft": "PAD_B_0",
+    "V_cadquery_mm3": 13610.784734481138,
+    "V_solidcraft_mm3": 13610.78473424548,
+    "rel_err": 1.7314016626392824e-11,
+    "bbox_err_mm": 5.684341886080802e-14
+   },
+   {
+    "group": "pads",
+    "cadquery": "PAD_A_1",
+    "solidcraft": "PAD_A_0 (2)",
+    "V_cadquery_mm3": 13610.784734247633,
+    "V_solidcraft_mm3": 13610.784734246348,
+    "rel_err": 9.435212913713629e-14,
+    "bbox_err_mm": 4.234834705130197e-11
+   },
+   {
+    "group": "pads",
+    "cadquery": "PAD_B_1",
+    "solidcraft": "PAD_B_0 (2)",
+    "V_cadquery_mm3": 13610.78473448233,
+    "V_solidcraft_mm3": 13610.784734245444,
+    "rel_err": 1.7404225815015492e-11,
+    "bbox_err_mm": 4.241940132487798e-11
+   },
+   {
+    "group": "pads",
+    "cadquery": "PAD_A_2",
+    "solidcraft": "PAD_A_0 (3)",
+    "V_cadquery_mm3": 13610.784734246216,
+    "V_solidcraft_mm3": 13610.78473424633,
+    "rel_err": 8.419524271444184e-15,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "pads",
+    "cadquery": "PAD_B_2",
+    "solidcraft": "PAD_B_0 (3)",
+    "V_cadquery_mm3": 13610.784734480992,
+    "V_solidcraft_mm3": 13610.784734246698,
+    "rel_err": 1.7213917837830777e-11,
+    "bbox_err_mm": 8.471090495731914e-11
+   },
+   {
+    "group": "headers",
+    "cadquery": "HEADER_IN",
+    "solidcraft": "HEADER_IN_OUTER",
+    "V_cadquery_mm3": 36845.35335807522,
+    "V_solidcraft_mm3": 36845.35335804754,
+    "rel_err": 7.511867913273397e-13,
+    "bbox_err_mm": 1.2707346286333632e-10
+   },
+   {
+    "group": "headers",
+    "cadquery": "HEADER_OUT",
+    "solidcraft": "HEADER_OUT_OUTER",
+    "V_cadquery_mm3": 36845.35335807545,
+    "V_solidcraft_mm3": 36845.35335804757,
+    "rel_err": 7.567160316420514e-13,
+    "bbox_err_mm": 1.2707346286333632e-10
+   },
+   {
+    "group": "holders",
+    "cadquery": "HOLDER_BOTTOM",
+    "solidcraft": "HOLDER_BOTTOM",
+    "V_cadquery_mm3": 60364.59436024775,
+    "V_solidcraft_mm3": 60364.59436011615,
+    "rel_err": 2.180089947803675e-12,
+    "bbox_err_mm": 1.2707346286333632e-10
+   },
+   {
+    "group": "holders",
+    "cadquery": "HOLDER_TOP",
+    "solidcraft": "HOLDER_TOP",
+    "V_cadquery_mm3": 60364.59436024775,
+    "V_solidcraft_mm3": 60364.59436011615,
+    "rel_err": 2.180089947803675e-12,
+    "bbox_err_mm": 1.2707346286333632e-10
+   },
+   {
+    "group": "base",
+    "cadquery": "BASE_PLATE",
+    "solidcraft": "BASE_PLATE",
+    "V_cadquery_mm3": 296670.87286930694,
+    "V_solidcraft_mm3": 296670.872869095,
+    "rel_err": 7.14374455895608e-13,
+    "bbox_err_mm": 1.2707346286333632e-10
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_BOTTOM_0",
+    "solidcraft": "BUSBAR_BOTTOM_0",
+    "V_cadquery_mm3": 20667.120383760943,
+    "V_solidcraft_mm3": 20667.120383760946,
+    "rel_err": 1.7602736808705247e-16,
+    "bbox_err_mm": 1.7763568394002505e-15
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_TOP_0",
+    "solidcraft": "BUSBAR_TOP_0",
+    "V_cadquery_mm3": 20667.120383760943,
+    "V_solidcraft_mm3": 20667.120383760946,
+    "rel_err": 1.7602736808705247e-16,
+    "bbox_err_mm": 1.7763568394002505e-15
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_BOTTOM_1",
+    "solidcraft": "BUSBAR_BOTTOM_0 (2)",
+    "V_cadquery_mm3": 20667.120383760943,
+    "V_solidcraft_mm3": 20667.120383760946,
+    "rel_err": 1.7602736808705247e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_TOP_1",
+    "solidcraft": "BUSBAR_TOP_0 (2)",
+    "V_cadquery_mm3": 20667.120383760943,
+    "V_solidcraft_mm3": 20667.120383760946,
+    "rel_err": 1.7602736808705247e-16,
+    "bbox_err_mm": 4.236255790601717e-11
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_BOTTOM_2",
+    "solidcraft": "BUSBAR_BOTTOM_0 (3)",
+    "V_cadquery_mm3": 20667.12038376094,
+    "V_solidcraft_mm3": 20667.120383760946,
+    "rel_err": 3.5205473617410493e-16,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_TOP_2",
+    "solidcraft": "BUSBAR_TOP_0 (3)",
+    "V_cadquery_mm3": 20667.12038376094,
+    "V_solidcraft_mm3": 20667.120383760946,
+    "rel_err": 3.5205473617410493e-16,
+    "bbox_err_mm": 8.472511581203435e-11
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_BOTTOM_3",
+    "solidcraft": "BUSBAR_BOTTOM_0 (4)",
+    "V_cadquery_mm3": 20667.12038376094,
+    "V_solidcraft_mm3": 20667.12038376094,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "busbars",
+    "cadquery": "BUSBAR_TOP_3",
+    "solidcraft": "BUSBAR_TOP_0 (4)",
+    "V_cadquery_mm3": 20667.12038376094,
+    "V_solidcraft_mm3": 20667.12038376094,
+    "rel_err": 0.0,
+    "bbox_err_mm": 1.2710188457276672e-10
+   },
+   {
+    "group": "endplates",
+    "cadquery": "END_PLATE_A",
+    "solidcraft": "END_PLATE_A",
+    "V_cadquery_mm3": 175696.0,
+    "V_solidcraft_mm3": 175695.99999999997,
+    "rel_err": 1.6564879369327536e-16,
+    "bbox_err_mm": 0.0
+   },
+   {
+    "group": "endplates",
+    "cadquery": "END_PLATE_B",
+    "solidcraft": "END_PLATE_B",
+    "V_cadquery_mm3": 175696.0,
+    "V_solidcraft_mm3": 175695.99999999997,
+    "rel_err": 1.6564879369327536e-16,
+    "bbox_err_mm": 1.2707346286333632e-10
+   },
+   {
+    "group": "potting",
+    "cadquery": "POTTING",
+    "solidcraft": "POTTING",
+    "V_cadquery_mm3": 1442295.0319271325,
+    "V_solidcraft_mm3": 1442295.0320716603,
+    "rel_err": 1.0020679277761632e-10,
+    "bbox_err_mm": 1.2707346286333632e-10
+   },
+   {
+    "group": "ports",
+    "cadquery": "PORT_IN",
+    "solidcraft": "PORT_IN",
+    "V_cadquery_mm3": 424.11500823462194,
+    "V_solidcraft_mm3": 424.1150082346228,
+    "rel_err": 2.0104246875423677e-15,
+    "bbox_err_mm": 7.105427357601002e-15
+   },
+   {
+    "group": "ports",
+    "cadquery": "PORT_OUT",
+    "solidcraft": "PORT_OUT",
+    "V_cadquery_mm3": 424.11500823462217,
+    "V_solidcraft_mm3": 424.11500823462336,
+    "rel_err": 2.814594562559311e-15,
+    "bbox_err_mm": 1.2707346286333632e-10
+   }
+  ]
+ }
+}

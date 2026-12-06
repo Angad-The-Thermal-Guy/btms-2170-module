@@ -7,11 +7,17 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT = ROOT / "params" / "module.yaml"
+V2 = ROOT / "params" / "module_v2.yaml"
 
 
 def load(path: str | Path | None = None, **overrides) -> dict:
-    """Load module.yaml. Overrides use dotted keys, e.g. load(**{"pad.k": 5.0})."""
-    with open(path or DEFAULT) as fh:
+    """Load module.yaml (V1) or a version name ("v1", "v2") or a path.
+    Overrides use dotted keys, e.g. load(**{"pad.k": 5.0})."""
+    if path in ("v1", None):
+        path = DEFAULT
+    elif path == "v2":
+        path = V2
+    with open(path) as fh:
         p = yaml.safe_load(fh)
     for key, val in overrides.items():
         set_path(p, key, val)

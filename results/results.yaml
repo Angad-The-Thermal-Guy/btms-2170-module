@@ -1,0 +1,89 @@
+# =====================================================================
+#  CFD results - fill in after each Fluent run, then:  python results/build_results.py
+#  Leave a value as null until it is measured. Nothing here is invented: every
+#  number in RESULTS.md that is not from this file comes from the hand calculations.
+# =====================================================================
+runs:
+  - id: M0_v2_2C
+    model: M0
+    version: v2
+    C_rate: 2.0
+    flow_Lpm: 4.0
+    filler: potting
+    mesh_cells: null            # fine mesh cell count
+    R_cf_middle_cell_K_W: null  # (T_contact_strip_mean - T_bulk_local) / q_cell, middle cell
+    T_core_rise_K: null         # hottest point inside the middle cell minus its contact-strip mean
+    T_far_side_rise_K: null     # hottest point on the can surface minus contact-strip mean
+    h_mean_W_m2K: null          # area-weighted on the heated port walls
+    energy_balance_rel: null
+  - id: M1_v1_2C
+    model: M1
+    version: v1
+    C_rate: 2.0
+    flow_Lpm: 4.0
+    filler: air
+    mesh_cells: null
+    T_can_max_C: null           # max over the ribbon-contact cells
+    T_hot_C: null               # hottest point in any cell
+    T_out_C: null
+    dp_Pa: null                 # inlet-outlet total pressure, ribbon only
+    energy_balance_rel: null
+  - id: M1_v2_2C
+    model: M1
+    version: v2
+    C_rate: 2.0
+    flow_Lpm: 4.0
+    filler: potting
+    mesh_cells: null
+    T_can_max_C: null
+    T_hot_C: null
+    T_out_C: null
+    dp_Pa: null
+    energy_balance_rel: null
+  - id: M1_v2_3C
+    model: M1
+    version: v2
+    C_rate: 3.0
+    flow_Lpm: 4.0
+    filler: potting
+    mesh_cells: null
+    T_can_max_C: null
+    T_hot_C: null
+    T_out_C: null
+    dp_Pa: null
+    energy_balance_rel: null
+  - id: M2_v1_air_2C
+    model: M2
+    version: v1
+    C_rate: 2.0
+    flow_Lpm: 4.0
+    filler: air
+    mesh_cells: null
+    T_outer_max_C: null
+    energy_balance_rel: null
+  - id: M2_v1_potting_2C
+    model: M2
+    version: v1
+    C_rate: 2.0
+    flow_Lpm: 4.0
+    filler: potting
+    mesh_cells: null
+    T_outer_max_C: null
+    energy_balance_rel: null
+  - id: M3_v2_Z
+    model: M3
+    version: v2
+    flow_Lpm: 4.0
+    mesh_cells: null
+    flow_share: [null, null, null]   # ribbon 0, 1, 2
+    dp_module_Pa: null
+
+gci:                               # M0, three meshes, finest first
+  - quantity: R_cf_middle_cell_K_W
+    version: v2
+    cells: [null, null, null]
+    values: [null, null, null]
+  - quantity: T_core_rise_K
+    version: v2
+    cells: [null, null, null]
+    values: [null, null, null]

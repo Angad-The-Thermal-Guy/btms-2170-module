@@ -40,6 +40,8 @@ cell:                      # Panasonic-type 2170 NCA cell (Model 3 class)
   k_radial: 0.5            # W/m-K  jelly-roll radial conductivity (literature range 0.2-1.0)
   k_axial: 30.0            # W/m-K  jelly-roll axial conductivity
   cp: 1050.0               # J/kg-K
+  can_t_mm: 0.25           # mm     can wall thickness                    ASSUMPTION
+  can_k: 50.0              # W/m-K  nickel-plated steel can               ASSUMPTION
 
 pad:
   k: 3.0                   # W/m-K  silicone gap pad
@@ -55,6 +57,8 @@ ribbon_material:           # AA3003 brazing-grade aluminium
 interstitial:              # what fills the 1 mm gaps between cells
   air_k: 0.026             # W/m-K  (as modelled: nothing in the gaps)
   potting_k: 0.7           # W/m-K  (filled epoxy / polyurethane potting, Tesla-style)
+  potting_rho: 1600.0      # kg/m3  (only used for the potted what-if)    ASSUMPTION
+  filler: air              # V1 as modelled: nothing in the gaps
 
 holder:
   k: 0.2                   # W/m-K  polycarbonate
